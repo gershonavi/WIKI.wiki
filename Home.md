@@ -9,7 +9,7 @@
 
 **הערה:** לפני העתקת ערך לוויקיפדיה, כדאי לעבור עליו ולוודא שהניסוח והעובדות תואמים את מקורותיו.
 
-## ערכים (116)
+## ערכים (119)
 
 ### אנליזה מרוכבת
 
@@ -40,6 +40,7 @@
 * [השערת אגו-ג'וגה](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%90%D7%92%D7%95-%D7%92%27%D7%95%D7%92%D7%94) – Agoh–Giuga conjecture
 * [השערת אופרמן](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%90%D7%95%D7%A4%D7%A8%D7%9E%D7%9F) – Oppermann's conjecture
 * [השערת ברוקאר](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%91%D7%A8%D7%95%D7%A7%D7%90%D7%A8) – Brocard's conjecture
+* [השערת גרים](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%92%D7%A8%D7%99%D7%9D)
 * [השערת למואן](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%9C%D7%9E%D7%95%D7%90%D7%9F) – Lemoine's conjecture
 * [השערת פירוזבח](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A4%D7%99%D7%A8%D7%95%D7%96%D7%91%D7%97) – Firoozbakht's conjecture
 * [משפט פרות](%D7%9E%D7%A9%D7%A4%D7%98-%D7%A4%D7%A8%D7%95%D7%AA) – Proth's theorem
@@ -104,6 +105,7 @@
 * [השערת קרמייקל על פונקציית אוילר](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A7%D7%A8%D7%9E%D7%99%D7%99%D7%A7%D7%9C-%D7%A2%D7%9C-%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%90%D7%95%D7%99%D7%9C%D7%A8) – Carmichael's totient function conjecture
 * [טור בל](%D7%98%D7%95%D7%A8-%D7%91%D7%9C) – Bell series
 * [מחלק אוניטרי](%D7%9E%D7%97%D7%9C%D7%A7-%D7%90%D7%95%D7%A0%D7%99%D7%98%D7%A8%D7%99) – Unitary divisor
+* [משפט ארדש-וינטנר](%D7%9E%D7%A9%D7%A4%D7%98-%D7%90%D7%A8%D7%93%D7%A9-%D7%95%D7%99%D7%A0%D7%98%D7%A0%D7%A8)
 * [נגזרת אריתמטית](%D7%A0%D7%92%D7%96%D7%A8%D7%AA-%D7%90%D7%A8%D7%99%D7%AA%D7%9E%D7%98%D7%99%D7%AA) – Arithmetic derivative
 * [סדר ממוצע של פונקציה אריתמטית](%D7%A1%D7%93%D7%A8-%D7%9E%D7%9E%D7%95%D7%A6%D7%A2-%D7%A9%D7%9C-%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%94-%D7%90%D7%A8%D7%99%D7%AA%D7%9E%D7%98%D7%99%D7%AA) – Average order of an arithmetic function
 * [סדר נורמלי של פונקציה אריתמטית](%D7%A1%D7%93%D7%A8-%D7%A0%D7%95%D7%A8%D7%9E%D7%9C%D7%99-%D7%A9%D7%9C-%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%94-%D7%90%D7%A8%D7%99%D7%AA%D7%9E%D7%98%D7%99%D7%AA) – Normal order of an arithmetic function
@@ -111,6 +113,7 @@
 * [סכום רמנוג'אן](%D7%A1%D7%9B%D7%95%D7%9D-%D7%A8%D7%9E%D7%A0%D7%95%D7%92%27%D7%90%D7%9F) – Ramanujan's sum
 * [פונקציה אדיטיבית (תורת המספרים)](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%94-%D7%90%D7%93%D7%99%D7%98%D7%99%D7%91%D7%99%D7%AA-%28%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D%29) – Additive function
 * [פונקציה כפלית לחלוטין](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%94-%D7%9B%D7%A4%D7%9C%D7%99%D7%AA-%D7%9C%D7%97%D7%9C%D7%95%D7%98%D7%99%D7%9F) – Completely multiplicative function
+* [פונקציית הדלתא של הולי](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%94%D7%93%D7%9C%D7%AA%D7%90-%D7%A9%D7%9C-%D7%94%D7%95%D7%9C%D7%99) – Hooley's delta function
 * [פונקציית מרטנס](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1) – Mertens function
 * [פונקציית פסי של דדקינד](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%A4%D7%A1%D7%99-%D7%A9%D7%9C-%D7%93%D7%93%D7%A7%D7%99%D7%A0%D7%93) – Dedekind psi function
 * [פונקציית צ'בישב](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%A6%27%D7%91%D7%99%D7%A9%D7%91) – Chebyshev function
