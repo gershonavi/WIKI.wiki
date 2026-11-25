@@ -47,7 +47,7 @@
 * [ההשערה הסינית](%D7%94%D7%94%D7%A9%D7%A2%D7%A8%D7%94-%D7%94%D7%A1%D7%99%D7%A0%D7%99%D7%AA) – Chinese hypothesis
 * [הוכחת השערת ברטראן](%D7%94%D7%95%D7%9B%D7%97%D7%AA-%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%91%D7%A8%D7%98%D7%A8%D7%90%D7%9F) – Proof of Bertrand's postulate
 * [השערת אגו-ג'וגה](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%90%D7%92%D7%95-%D7%92%27%D7%95%D7%92%D7%94) – Agoh–Giuga conjecture
-* [השערת אגרוול](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%90%D7%92%D7%A8%D7%95%D7%95%D7%9C)
+* [השערת אגרוול](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%90%D7%92%D7%A8%D7%95%D7%95%D7%9C) – Agrawal's conjecture
 * [השערת אופרמן](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%90%D7%95%D7%A4%D7%A8%D7%9E%D7%9F) – Oppermann's conjecture
 * [השערת ברוקאר](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%91%D7%A8%D7%95%D7%A7%D7%90%D7%A8) – Brocard's conjecture
 * [השערת גרים](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%92%D7%A8%D7%99%D7%9D) – Grimm's conjecture
