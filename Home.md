@@ -155,7 +155,7 @@
 
 * [הוכחת נוסחת מכפלת אוילר לפונקציית זטא של רימן](%D7%94%D7%95%D7%9B%D7%97%D7%AA-%D7%A0%D7%95%D7%A1%D7%97%D7%AA-%D7%9E%D7%9B%D7%A4%D7%9C%D7%AA-%D7%90%D7%95%D7%99%D7%9C%D7%A8-%D7%9C%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%96%D7%98%D7%90-%D7%A9%D7%9C-%D7%A8%D7%99%D7%9E%D7%9F) – Proof of the Euler product formula for the Riemann zeta function
 * [הטרנסצנדנט של לרך](%D7%94%D7%98%D7%A8%D7%A0%D7%A1%D7%A6%D7%A0%D7%93%D7%A0%D7%98-%D7%A9%D7%9C-%D7%9C%D7%A8%D7%9A) – Lerch transcendent
-* [הקריטריון של וייל](%D7%94%D7%A7%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%95%D7%9F-%D7%A9%D7%9C-%D7%95%D7%99%D7%99%D7%9C)
+* [הקריטריון של וייל](%D7%94%D7%A7%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%95%D7%9F-%D7%A9%D7%9C-%D7%95%D7%99%D7%99%D7%9C) – Weil's criterion
 * [השערת הילברט-פוליה](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%94%D7%99%D7%9C%D7%91%D7%A8%D7%98-%D7%A4%D7%95%D7%9C%D7%99%D7%94) – Hilbert–Pólya conjecture
 * [השערת רימן המוכללת](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A8%D7%99%D7%9E%D7%9F-%D7%94%D7%9E%D7%95%D7%9B%D7%9C%D7%9C%D7%AA) – Generalized Riemann hypothesis
 * [מחלקת סלברג](%D7%9E%D7%97%D7%9C%D7%A7%D7%AA-%D7%A1%D7%9C%D7%91%D7%A8%D7%92) – Selberg class
