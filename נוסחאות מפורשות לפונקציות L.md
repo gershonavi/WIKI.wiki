@@ -1,4 +1,4 @@
-ב[מתמטיקה](https://he.wikipedia.org/wiki/%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94), ובפרט ב[תורת המספרים האנליטית](%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%AA), **הנוסחאות המפורשות לפונקציות L** הן קשרים בין סכומים על פני האפסים המרוכבים של [פונקציית L](https://he.wikipedia.org/wiki/%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA_L) לבין סכומים על פני חזקות של [מספרים ראשוניים](https://he.wikipedia.org/wiki/%D7%9E%D7%A1%D7%A4%D7%A8_%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99). הנוסחה הראשונה מסוג זה הוצגה על ידי [ברנהרד רימן](https://he.wikipedia.org/wiki/%D7%91%D7%A8%D7%A0%D7%94%D7%A8%D7%93_%D7%A8%D7%99%D7%9E%D7%9F) בשנת 1859 עבור [פונקציית זטא של רימן](https://he.wikipedia.org/wiki/%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA_%D7%96%D7%98%D7%90_%D7%A9%D7%9C_%D7%A8%D7%99%D7%9E%D7%9F).[^1] נוסחאות מפורשות שימשו גם לקבלת חסמים על הדיסקרימיננטה ועל המוליך של [שדות מספרים](https://he.wikipedia.org/wiki/%D7%A9%D7%93%D7%94_%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D).
+ב[מתמטיקה](https://he.wikipedia.org/wiki/%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94), ובפרט ב[תורת המספרים האנליטית](https%3A//he.wikipedia.org/wiki/%D7%AA%D7%95%D7%A8%D7%AA_%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D_%D7%94%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%AA), **הנוסחאות המפורשות לפונקציות L** הן קשרים בין סכומים על פני האפסים המרוכבים של [פונקציית L](https://he.wikipedia.org/wiki/%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA_L) לבין סכומים על פני חזקות של [מספרים ראשוניים](https://he.wikipedia.org/wiki/%D7%9E%D7%A1%D7%A4%D7%A8_%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99). הנוסחה הראשונה מסוג זה הוצגה על ידי [ברנהרד רימן](https://he.wikipedia.org/wiki/%D7%91%D7%A8%D7%A0%D7%94%D7%A8%D7%93_%D7%A8%D7%99%D7%9E%D7%9F) בשנת 1859 עבור [פונקציית זטא של רימן](https://he.wikipedia.org/wiki/%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA_%D7%96%D7%98%D7%90_%D7%A9%D7%9C_%D7%A8%D7%99%D7%9E%D7%9F).<sup>[[1]](#user-content-fn-1)</sup> נוסחאות מפורשות שימשו גם לקבלת חסמים על הדיסקרימיננטה ועל המוליך של [שדות מספרים](https://he.wikipedia.org/wiki/%D7%A9%D7%93%D7%94_%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D).
 
 ## הנוסחה המפורשת של רימן
 
@@ -12,7 +12,7 @@
 
 
 
-כלומר בנקודות אי-הרציפות היא מקבלת את ה[ממוצע](https://he.wikipedia.org/wiki/%D7%9E%D7%9E%D7%95%D7%A6%D7%A2_%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%99) של הגבול משמאל והגבול מימין.[^2] רימן ניסח את הנוסחה באמצעות הפונקציה הקשורה
+כלומר בנקודות אי-הרציפות היא מקבלת את ה[ממוצע](https://he.wikipedia.org/wiki/%D7%9E%D7%9E%D7%95%D7%A6%D7%A2_%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%99) של הגבול משמאל והגבול מימין.<sup>[[2]](#user-content-fn-2)</sup> רימן ניסח את הנוסחה באמצעות הפונקציה הקשורה
 
 
 
@@ -22,7 +22,7 @@ f(x) = \pi_0(x) + \frac{1}{2}\,\pi_0(x^{1/2}) + \frac{1}{3}\,\pi_0(x^{1/3}) + \c
 
 
 
-שבה חזקה $`p^n`$ של ראשוני נספרת כ-$`1/n`$ של ראשוני. את $`\pi_0`$ ניתן לשחזר מ-$`f`$ באמצעות [פונקציית מביוס](https://he.wikipedia.org/wiki/%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA_%D7%9E%D7%91%D7%99%D7%95%D7%A1) $`\mu(n)`$:[^3]
+שבה חזקה $`p^n`$ של ראשוני נספרת כ-$`1/n`$ של ראשוני. את $`\pi_0`$ ניתן לשחזר מ-$`f`$ באמצעות [פונקציית מביוס](https://he.wikipedia.org/wiki/%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA_%D7%9E%D7%91%D7%99%D7%95%D7%A1) $`\mu(n)`$:<sup>[[3]](#user-content-fn-3)</sup>
 
 
 
@@ -52,9 +52,9 @@ f(x) = \operatorname{li}(x) - \sum_\rho \operatorname{li}(x^\rho) - \log(2) + \i
 
 
 
-האיברים $`\operatorname{li}(x^\rho)`$ דורשים הגדרה זהירה, מאחר של-$`\operatorname{li}`$ יש [נקודות הסתעפות](https://he.wikipedia.org/wiki/%D7%A0%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%AA%D7%A2%D7%A4%D7%95%D7%AA) ב-0 וב-1; הם מוגדרים באמצעות [המשכה אנליטית](https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%A9%D7%9B%D7%94_%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%AA) במשתנה המרוכב $`\rho`$ בתחום $`x>1`$, $`\operatorname{Re}(\rho)>0`$. גם האיברים האחרים מתאימים לאפסים: האיבר הדומיננטי $`\operatorname{li}(x)`$ נובע מהקוטב ב-$`s=1`$, הנחשב כאפס מריבוי $`-1`$, והאיברים הקטנים הנותרים נובעים מהאפסים הטריוויאליים. הנוסחה מראה שאפסי פונקציית זטא של רימן שולטים בתנודות של הראשוניים סביב מיקומם ה"צפוי".[^4]
+האיברים $`\operatorname{li}(x^\rho)`$ דורשים הגדרה זהירה, מאחר של-$`\operatorname{li}`$ יש [נקודות הסתעפות](https://he.wikipedia.org/wiki/%D7%A0%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%AA%D7%A2%D7%A4%D7%95%D7%AA) ב-0 וב-1; הם מוגדרים באמצעות [המשכה אנליטית](https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%A9%D7%9B%D7%94_%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%AA) במשתנה המרוכב $`\rho`$ בתחום $`x>1`$, $`\operatorname{Re}(\rho)>0`$. גם האיברים האחרים מתאימים לאפסים: האיבר הדומיננטי $`\operatorname{li}(x)`$ נובע מהקוטב ב-$`s=1`$, הנחשב כאפס מריבוי $`-1`$, והאיברים הקטנים הנותרים נובעים מהאפסים הטריוויאליים. הנוסחה מראה שאפסי פונקציית זטא של רימן שולטים בתנודות של הראשוניים סביב מיקומם ה"צפוי".<sup>[[4]](#user-content-fn-4)</sup>
 
-ההוכחה המלאה הראשונה של פון מנגולד, משנת 1895, החלה בהוכחת הנוסחה הבאה עבור [פונקציית צ'בישב](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%A6%27%D7%91%D7%99%D7%A9%D7%91) $`\psi`$:[^5]
+ההוכחה המלאה הראשונה של פון מנגולד, משנת 1895, החלה בהוכחת הנוסחה הבאה עבור [פונקציית צ'בישב](https%3A//he.wikipedia.org/wiki/%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA_%D7%A6%27%D7%91%D7%99%D7%A9%D7%91) $`\psi`$:<sup>[[5]](#user-content-fn-5)</sup>
 
 
 
@@ -64,7 +64,7 @@ f(x) = \operatorname{li}(x) - \sum_\rho \operatorname{li}(x^\rho) - \log(2) + \i
 
 
 
-כאשר $`\sigma > 1`$, $`\psi(x) = \sum_{p^k \le x} \log p`$ ו-$`\psi_0`$ היא הגרסה המנורמלת שלה (ממוצע הגבולות משני הצדדים). אגף שמאל הוא [התמרת מלין](%D7%94%D7%AA%D7%9E%D7%A8%D7%AA-%D7%9E%D7%9C%D7%99%D7%9F) הפוכה, ואגף ימין מתקבל מ[משפט השאריות](https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%A4%D7%98_%D7%94%D7%A9%D7%90%D7%A8%D7%99%D7%95%D7%AA); מנוסחה זו עבר פון מנגולד לנוסחה ששרטט רימן. גם טור זה מתכנס בתנאי, והסכום על האפסים נלקח שוב לפי סדר עולה של החלק המדומה:[^6]
+כאשר $`\sigma > 1`$, $`\psi(x) = \sum_{p^k \le x} \log p`$ ו-$`\psi_0`$ היא הגרסה המנורמלת שלה (ממוצע הגבולות משני הצדדים). אגף שמאל הוא [התמרת מלין](https%3A//he.wikipedia.org/wiki/%D7%94%D7%AA%D7%9E%D7%A8%D7%AA_%D7%9E%D7%9C%D7%99%D7%9F) הפוכה, ואגף ימין מתקבל מ[משפט השאריות](https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%A4%D7%98_%D7%94%D7%A9%D7%90%D7%A8%D7%99%D7%95%D7%AA); מנוסחה זו עבר פון מנגולד לנוסחה ששרטט רימן. גם טור זה מתכנס בתנאי, והסכום על האפסים נלקח שוב לפי סדר עולה של החלק המדומה:<sup>[[6]](#user-content-fn-6)</sup>
 
 
 
@@ -76,7 +76,7 @@ f(x) = \operatorname{li}(x) - \sum_\rho \operatorname{li}(x^\rho) - \log(2) + \i
 
 ## הנוסחה המפורשת של וייל
 
-ישנן כמה דרכים, השונות זו מזו במעט, לנסח את הנוסחה המפורשת. הגרסה של [אנדרה וייל](https://he.wikipedia.org/wiki/%D7%90%D7%A0%D7%93%D7%A8%D7%94_%D7%95%D7%99%D7%99%D7%9C) קובעת כי[^7]
+ישנן כמה דרכים, השונות זו מזו במעט, לנסח את הנוסחה המפורשת. הגרסה של [אנדרה וייל](https://he.wikipedia.org/wiki/%D7%90%D7%A0%D7%93%D7%A8%D7%94_%D7%95%D7%99%D7%99%D7%9C) קובעת כי<sup>[[7]](#user-content-fn-7)</sup>
 
 
 
@@ -146,7 +146,7 @@ g(u) = \sum_{n=1}^\infty \Lambda(n) \left[ \delta(u+\ln n) + \delta(u-\ln n) \ri
 
 ## השערת הילברט-פוליה
 
-לפי [השערת הילברט-פוליה](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%94%D7%99%D7%9C%D7%91%D7%A8%D7%98-%D7%A4%D7%95%D7%9C%D7%99%D7%94), האפסים המרוכבים $`\rho`$ אמורים להיות ה[ערכים העצמיים](https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%9A_%D7%A2%D7%A6%D7%9E%D7%99) של [אופרטור](https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%A4%D7%A8%D7%98%D7%95%D7%A8) ליניארי מסוים $`T`$. במקרה זה הסכום על האפסים בנוסחה המפורשת ניתן, לפחות באופן פורמלי, כ[עקבה](https://he.wikipedia.org/wiki/%D7%A2%D7%A7%D7%91%D7%94_%28%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%94) "wikilink"):
+לפי [השערת הילברט-פוליה](https%3A//he.wikipedia.org/wiki/%D7%94%D7%A9%D7%A2%D7%A8%D7%AA_%D7%94%D7%99%D7%9C%D7%91%D7%A8%D7%98-%D7%A4%D7%95%D7%9C%D7%99%D7%94), האפסים המרוכבים $`\rho`$ אמורים להיות ה[ערכים העצמיים](https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%9A_%D7%A2%D7%A6%D7%9E%D7%99) של [אופרטור](https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%A4%D7%A8%D7%98%D7%95%D7%A8) ליניארי מסוים $`T`$. במקרה זה הסכום על האפסים בנוסחה המפורשת ניתן, לפחות באופן פורמלי, כ[עקבה](https://he.wikipedia.org/wiki/%D7%A2%D7%A7%D7%91%D7%94_%28%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%94%29):
 
 
 
@@ -156,7 +156,7 @@ g(u) = \sum_{n=1}^\infty \Lambda(n) \left[ \delta(u+\ln n) + \delta(u-\ln n) \ri
 
 
 
-וייל פיתח בשנת 1952 נוסחאות מפורשות עבור משפחה רחבה של פונקציות L.[^8] הוא הרחיב תחילה את הרעיון לפונקציות זטא מקומיות, וניסח בהקשר זה גרסה של [השערת רימן המוכללת](https://he.wikipedia.org/wiki/%D7%94%D7%A9%D7%A2%D7%A8%D7%AA_%D7%A8%D7%99%D7%9E%D7%9F) כטענת חיוביות על פונקציה מוכללת על [חבורה טופולוגית](https://he.wikipedia.org/wiki/%D7%97%D7%91%D7%95%D7%A8%D7%94_%D7%98%D7%95%D7%A4%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%AA). עבודות מאוחרות יותר של [אלאן קון](https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%90%D7%9F_%D7%A7%D7%95%D7%9F) העמיקו ברקע של האנליזה הפונקציונלית, וסיפקו נוסחת עקבה שתקפותה שקולה להשערת רימן מוכללת מסוג זה.[^9] נקודת מבט שונה במעט הציג ראלף מאייר, שגזר את הנוסחה המפורשת של וייל באמצעות [אנליזה הרמונית](https://he.wikipedia.org/wiki/%D7%90%D7%A0%D7%9C%D7%99%D7%96%D7%94_%D7%94%D7%A8%D7%9E%D7%95%D7%A0%D7%99%D7%AA) על מרחבי אדלים.[^10]
+וייל פיתח בשנת 1952 נוסחאות מפורשות עבור משפחה רחבה של פונקציות L.<sup>[[8]](#user-content-fn-8)</sup> הוא הרחיב תחילה את הרעיון לפונקציות זטא מקומיות, וניסח בהקשר זה גרסה של [השערת רימן המוכללת](https://he.wikipedia.org/wiki/%D7%94%D7%A9%D7%A2%D7%A8%D7%AA_%D7%A8%D7%99%D7%9E%D7%9F) כטענת חיוביות על פונקציה מוכללת על [חבורה טופולוגית](https://he.wikipedia.org/wiki/%D7%97%D7%91%D7%95%D7%A8%D7%94_%D7%98%D7%95%D7%A4%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%AA). עבודות מאוחרות יותר של [אלאן קון](https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%90%D7%9F_%D7%A7%D7%95%D7%9F) העמיקו ברקע של האנליזה הפונקציונלית, וסיפקו נוסחת עקבה שתקפותה שקולה להשערת רימן מוכללת מסוג זה.<sup>[[9]](#user-content-fn-9)</sup> נקודת מבט שונה במעט הציג ראלף מאייר, שגזר את הנוסחה המפורשת של וייל באמצעות [אנליזה הרמונית](https://he.wikipedia.org/wiki/%D7%90%D7%A0%D7%9C%D7%99%D7%96%D7%94_%D7%94%D7%A8%D7%9E%D7%95%D7%A0%D7%99%D7%AA) על מרחבי אדלים.<sup>[[10]](#user-content-fn-10)</sup>
 
 ## ראו גם
 
@@ -177,26 +177,28 @@ g(u) = \sum_{n=1}^\infty \Lambda(n) \left[ \delta(u+\ln n) + \delta(u-\ln n) \ri
 
 
 
-[^1]: Bernhard Riemann, *Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse*, Monatsberichte der Berliner Akademie, 1859
 
-[^2]: David R. Wilkins (translator), [On the Number of Prime Numbers less than a Given Quantity](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf), Clay Mathematics Institute, 1998
 
-[^3]: Xian-Jin Li, *Explicit formulas for Dirichlet and Hecke L-functions*, Illinois Journal of Mathematics **48** (2004), no. 2, pp. 491–503, [<doi:10.1215/ijm/1258138394>](https://doi.org/10.1215/ijm/1258138394)
 
-[^4]: Don Zagier, *The first 50 million prime numbers*, The Mathematical Intelligencer **1** (1977), suppl. 2, pp. 7–19, [<doi:10.1007/bf03351556>](https://doi.org/10.1007/bf03351556)
 
-[^5]: Hans von Mangoldt, *Zu Riemanns Abhandlung "Über die Anzahl der Primzahlen unter einer gegebenen Grösse"*, Journal für die reine und angewandte Mathematik **114** (1895), pp. 255–305
 
-[^6]: A. E. Ingham, *The Distribution of Prime Numbers*, 2nd ed., Cambridge Tracts in Mathematics and Mathematical Physics 30, Cambridge University Press, 1990, p. 77
 
-[^7]: André Weil, *Sur les "formules explicites" de la théorie des nombres premiers*, Comm. Sém. Math. Univ. Lund, Tome Supplémentaire (1952), pp. 252–265
 
-[^8]:
+<sup>[[8]](#user-content-fn-8)</sup>:
 
-[^9]: Alain Connes, *Trace formula in noncommutative geometry and the zeros of the Riemann zeta function*, Selecta Mathematica **5** (1999), no. 1, pp. 29–106, [<doi:10.1007/s000290050042>](https://doi.org/10.1007/s000290050042)
 
-[^10]: Ralf Meyer, *On a representation of the idele class group related to primes and zeros of L-functions*, Duke Mathematical Journal **127** (2005), no. 3, pp. 519–595, [<doi:10.1215/s0012-7094-04-12734-4>](https://doi.org/10.1215/s0012-7094-04-12734-4)
 
+
+
+<a id="fn-1"></a>1. Bernhard Riemann, *Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse*, Monatsberichte der Berliner Akademie, 1859  
+<a id="fn-2"></a>2. David R. Wilkins (translator), [On the Number of Prime Numbers less than a Given Quantity](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf), Clay Mathematics Institute, 1998  
+<a id="fn-3"></a>3. Xian-Jin Li, *Explicit formulas for Dirichlet and Hecke L-functions*, Illinois Journal of Mathematics **48** (2004), no. 2, pp. 491–503, [<doi:10.1215/ijm/1258138394>](https://doi.org/10.1215/ijm/1258138394)  
+<a id="fn-4"></a>4. Don Zagier, *The first 50 million prime numbers*, The Mathematical Intelligencer **1** (1977), suppl. 2, pp. 7–19, [<doi:10.1007/bf03351556>](https://doi.org/10.1007/bf03351556)  
+<a id="fn-5"></a>5. Hans von Mangoldt, *Zu Riemanns Abhandlung "Über die Anzahl der Primzahlen unter einer gegebenen Grösse"*, Journal für die reine und angewandte Mathematik **114** (1895), pp. 255–305  
+<a id="fn-6"></a>6. A. E. Ingham, *The Distribution of Prime Numbers*, 2nd ed., Cambridge Tracts in Mathematics and Mathematical Physics 30, Cambridge University Press, 1990, p. 77  
+<a id="fn-7"></a>7. André Weil, *Sur les "formules explicites" de la théorie des nombres premiers*, Comm. Sém. Math. Univ. Lund, Tome Supplémentaire (1952), pp. 252–265  
+<a id="fn-9"></a>9. Alain Connes, *Trace formula in noncommutative geometry and the zeros of the Riemann zeta function*, Selecta Mathematica **5** (1999), no. 1, pp. 29–106, [<doi:10.1007/s000290050042>](https://doi.org/10.1007/s000290050042)  
+<a id="fn-10"></a>10. Ralf Meyer, *On a representation of the idele class group related to primes and zeros of L-functions*, Duke Mathematical Journal **127** (2005), no. 3, pp. 519–595, [<doi:10.1215/s0012-7094-04-12734-4>](https://doi.org/10.1215/s0012-7094-04-12734-4)  
 
 ---
 קטגוריות: פונקציות זטא · תורת המספרים האנליטית · מספרים ראשוניים
