@@ -203,7 +203,7 @@
 * [מספר חלק](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%97%D7%9C%D7%A7) – Smooth number
 * [משפט בראואר-זיגל](%D7%9E%D7%A9%D7%A4%D7%98-%D7%91%D7%A8%D7%90%D7%95%D7%90%D7%A8-%D7%96%D7%99%D7%92%D7%9C) – Brauer–Siegel theorem
 * [משפט ברבן-דבנפורט-הלברשטם](%D7%9E%D7%A9%D7%A4%D7%98-%D7%91%D7%A8%D7%91%D7%9F-%D7%93%D7%91%D7%A0%D7%A4%D7%95%D7%A8%D7%98-%D7%94%D7%9C%D7%91%D7%A8%D7%A9%D7%98%D7%9D) – Barban–Davenport–Halberstam theorem
-* [משפט דזוייה-דרס-טננבאום](%D7%9E%D7%A9%D7%A4%D7%98-%D7%93%D7%96%D7%95%D7%99%D7%99%D7%94-%D7%93%D7%A8%D7%A1-%D7%98%D7%A0%D7%A0%D7%91%D7%90%D7%95%D7%9D)
+* [משפט דזוייה-דרס-טננבאום](%D7%9E%D7%A9%D7%A4%D7%98-%D7%93%D7%96%D7%95%D7%99%D7%99%D7%94-%D7%93%D7%A8%D7%A1-%D7%98%D7%A0%D7%A0%D7%91%D7%90%D7%95%D7%9D) – Deshouillers–Dress–Tenenbaum theorem
 * [משפט הערך הממוצע של וינוגרדוב](%D7%9E%D7%A9%D7%A4%D7%98-%D7%94%D7%A2%D7%A8%D7%9A-%D7%94%D7%9E%D7%9E%D7%95%D7%A6%D7%A2-%D7%A9%D7%9C-%D7%95%D7%99%D7%A0%D7%95%D7%92%D7%A8%D7%93%D7%95%D7%91) – Vinogradov's mean-value theorem
 * [משפט מאייר](%D7%9E%D7%A9%D7%A4%D7%98-%D7%9E%D7%90%D7%99%D7%99%D7%A8) – Maier's theorem
 * [משפט פרידלנדר-איוואניץ](%D7%9E%D7%A9%D7%A4%D7%98-%D7%A4%D7%A8%D7%99%D7%93%D7%9C%D7%A0%D7%93%D7%A8-%D7%90%D7%99%D7%95%D7%95%D7%90%D7%A0%D7%99%D7%A5) – Friedlander–Iwaniec theorem
