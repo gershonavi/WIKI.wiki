@@ -344,7 +344,7 @@
 * [שדה מונוגני](%D7%A9%D7%93%D7%94-%D7%9E%D7%95%D7%A0%D7%95%D7%92%D7%A0%D7%99) – Monogenic field
 * [שדה ממעלה שלישית](%D7%A9%D7%93%D7%94-%D7%9E%D7%9E%D7%A2%D7%9C%D7%94-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA) – Cubic field
 * [שדה ממשי לחלוטין](%D7%A9%D7%93%D7%94-%D7%9E%D7%9E%D7%A9%D7%99-%D7%9C%D7%97%D7%9C%D7%95%D7%98%D7%99%D7%9F) – Totally real number field
-* [שלם פרו-סופי](%D7%A9%D7%9C%D7%9D-%D7%A4%D7%A8%D7%95-%D7%A1%D7%95%D7%A4%D7%99)
+* [שלם פרו-סופי](%D7%A9%D7%9C%D7%9D-%D7%A4%D7%A8%D7%95-%D7%A1%D7%95%D7%A4%D7%99) – Profinite integer
 * [שלם ריבועי](%D7%A9%D7%9C%D7%9D-%D7%A8%D7%99%D7%91%D7%95%D7%A2%D7%99) – Quadratic integer
 * [תורת המספרים האנליטית המופשטת](%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%AA-%D7%94%D7%9E%D7%95%D7%A4%D7%A9%D7%98%D7%AA) – Abstract analytic number theory
 * [תורת קומר](%D7%AA%D7%95%D7%A8%D7%AA-%D7%A7%D7%95%D7%9E%D7%A8) – Kummer theory
