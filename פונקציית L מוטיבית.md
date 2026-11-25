@@ -26,7 +26,11 @@
 <a id="fn-4"></a>4. P. Deligne, *Valeurs de fonctions L et périodes d'intégrales*, in: A. Borel, W. Casselman (eds.), Automorphic Forms, Representations, and L-Functions, Proc. Sympos. Pure Math. **33**, part 2, AMS, 1979, pp. 313–346  
 
 ---
-קטגוריות: פונקציות זטא · גאומטריה אלגברית
+**בקורס:** [שיעור 20: תבניות אוטומורפיות ותוכנית לנגלנדס (בכתיבה)](%D7%A7%D7%95%D7%A8%D7%A1)
+
+
+---
+קטגוריות: [פונקציות זטא](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA-%D7%96%D7%98%D7%90) · [גאומטריה אלגברית](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94-%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA)
 
 
 ---

@@ -66,7 +66,11 @@ L(1, \chi_d) = \frac{2\pi h}{w\sqrt{|d|} },
 <a id="fn-3"></a>3. M. Flach, [The Tamagawa Number Conjecture](http://www.dpmms.cam.ac.uk/Seminars/Kuwait/abstracts/L56.pdf)  
 
 ---
-קטגוריות: פונקציות זטא
+**בקורס:** [שיעור 13: קרקטרים של דיריכלה ופונקציות L](13-%D7%A7%D7%A8%D7%A7%D7%98%D7%A8%D7%99%D7%9D-%D7%95%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA-L)
+
+
+---
+קטגוריות: [פונקציות זטא](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA-%D7%96%D7%98%D7%90)
 
 
 ---

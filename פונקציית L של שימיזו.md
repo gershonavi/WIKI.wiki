@@ -32,7 +32,11 @@ L(M,V,s) = \sum_{\mu\in (M\setminus\{0\})/V} \frac{\mathrm{sign}\, N(\mu)}{|N(\m
 <a id="fn-2"></a>2. M. F. Atiyah, H. Donnelly, I. M. Singer, *Eta invariants, signature defects of cusps, and values of L-functions*, Annals of Mathematics (2) **118** (1983), no. 1, pp. 131–177  
 
 ---
-קטגוריות: פונקציות זטא
+**בקורס:** [שיעור 20: תבניות אוטומורפיות ותוכנית לנגלנדס (בכתיבה)](%D7%A7%D7%95%D7%A8%D7%A1)
+
+
+---
+קטגוריות: [פונקציות זטא](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA-%D7%96%D7%98%D7%90)
 
 
 ---

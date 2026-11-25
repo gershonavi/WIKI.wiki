@@ -177,7 +177,11 @@ Z(t) = o\left(\exp\left(\frac{10 \log t}{\log \log t}\right)\right),
 <a id="fn-1"></a>1. Kyle Pratt, Nicolas Robles, Alexandru Zaharescu, Dirk Zeindler, *More than five-twelfths of the zeros of ζ are on the critical line*, 2018, [arXiv:1802.10521](https://arxiv.org/abs/1802.10521)  
 
 ---
-קטגוריות: פונקציות זטא · תורת המספרים האנליטית
+**בקורס:** [שיעור 12: משפט המספרים הראשוניים ואפסי זטא](12-%D7%9E%D7%A9%D7%A4%D7%98-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99%D7%99%D7%9D)
+
+
+---
+קטגוריות: [פונקציות זטא](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA-%D7%96%D7%98%D7%90) · [תורת המספרים האנליטית](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%AA)
 
 
 ---
