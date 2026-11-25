@@ -235,7 +235,7 @@
 * [השערת קרמר](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A7%D7%A8%D7%9E%D7%A8) – Cramér's conjecture
 * [זוג להמר](%D7%96%D7%95%D7%92-%D7%9C%D7%94%D7%9E%D7%A8) – Lehmer pair
 * [יחס לנדסברג-שאר](%D7%99%D7%97%D7%A1-%D7%9C%D7%A0%D7%93%D7%A1%D7%91%D7%A8%D7%92-%D7%A9%D7%90%D7%A8) – Landsberg–Schaar relation
-* [מידת מאהלר](%D7%9E%D7%99%D7%93%D7%AA-%D7%9E%D7%90%D7%94%D7%9C%D7%A8)
+* [מידת מאהלר](%D7%9E%D7%99%D7%93%D7%AA-%D7%9E%D7%90%D7%94%D7%9C%D7%A8) – Mahler measure
 * [מכפלת אוילר חלקית](%D7%9E%D7%9B%D7%A4%D7%9C%D7%AA-%D7%90%D7%95%D7%99%D7%9C%D7%A8-%D7%97%D7%9C%D7%A7%D7%99%D7%AA) – Partial Euler Product
 * [מספר חלק](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%97%D7%9C%D7%A7) – Smooth number
 * [מספר רייזל](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A8%D7%99%D7%99%D7%96%D7%9C) – Riesel number
