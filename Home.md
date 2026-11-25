@@ -1,1 +1,138 @@
-ויקי תורת המספרים בעברית – הדף יתעדכן אוטומטית מהריפו.
+
+אוסף ערכים בתורת המספרים, מתורגמים לעברית מוויקיפדיה האנגלית.
+כל ערך מופיע פעמיים: כדף לקריאה בתיקייה [`pages/`](https://github.com/gershonavi/WIKI/tree/main/pages), וכקוד ויקי בתיקייה [`wiki/`](https://github.com/gershonavi/WIKI/tree/main/wiki) שאפשר להעתיק ישירות לוויקיפדיה.
+
+**רישיון:** התוכן ברישיון [CC BY-SA 4.0](LICENSE-CONTENT), כמו ויקיפדיה, כך שכל אחד רשאי להעתיק אותו בחזרה לוויקיפדיה עם ציון המקור. הקוד (סקריפט ההמרה) ברישיון [MIT](https://github.com/gershonavi/WIKI/blob/main/LICENSE).
+
+**הערה:** התרגומים נעשו בעזרת מכונה. כדאי לבדוק ולהגיה כל ערך לפני שמפרסמים אותו.
+
+## ערכים (70)
+
+### אנליזה מרוכבת
+
+* [התמרת מלין](%D7%94%D7%AA%D7%9E%D7%A8%D7%AA-%D7%9E%D7%9C%D7%99%D7%9F) – Mellin transform
+
+### בעיות פתוחות בתורת המספרים
+
+* [השערת בוניאקובסקי](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%91%D7%95%D7%A0%D7%99%D7%90%D7%A7%D7%95%D7%91%D7%A1%D7%A7%D7%99) – Bunyakovsky conjecture
+* [השערת דיקסון](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%93%D7%99%D7%A7%D7%A1%D7%95%D7%9F) – Dickson's conjecture
+* [השערת המתאם הזוגי של מונטגומרי](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%9D-%D7%94%D7%96%D7%95%D7%92%D7%99-%D7%A9%D7%9C-%D7%9E%D7%95%D7%A0%D7%98%D7%92%D7%95%D7%9E%D7%A8%D7%99) – Montgomery's pair correlation conjecture
+* [מספר אידוניאלי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%90%D7%99%D7%93%D7%95%D7%A0%D7%99%D7%90%D7%9C%D7%99) – Idoneal number
+
+### מטריצות
+
+* [מטריצת רדהפר](%D7%9E%D7%98%D7%A8%D7%99%D7%A6%D7%AA-%D7%A8%D7%93%D7%94%D7%A4%D7%A8) – Redheffer matrix
+
+### מספרים ראשוניים
+
+* [פונקציות אומגה ראשוניות](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA-%D7%90%D7%95%D7%9E%D7%92%D7%94-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99%D7%95%D7%AA) – Prime omega function
+
+### משפטים באנליזה מרוכבת
+
+* [משפט ההיפוך של מלין](%D7%9E%D7%A9%D7%A4%D7%98-%D7%94%D7%94%D7%99%D7%A4%D7%95%D7%9A-%D7%A9%D7%9C-%D7%9E%D7%9C%D7%99%D7%9F) – Mellin inversion theorem
+
+### משפטים בתורת המספרים
+
+* [משפט ארדש-קאץ](%D7%9E%D7%A9%D7%A4%D7%98-%D7%90%D7%A8%D7%93%D7%A9-%D7%A7%D7%90%D7%A5) – Erdős–Kac theorem
+* [משפט בומביירי-וינוגרדוב](%D7%9E%D7%A9%D7%A4%D7%98-%D7%91%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%A8%D7%99-%D7%95%D7%99%D7%A0%D7%95%D7%92%D7%A8%D7%93%D7%95%D7%91) – Bombieri–Vinogradov theorem
+* [משפט ברון-טיצ'מרש](%D7%9E%D7%A9%D7%A4%D7%98-%D7%91%D7%A8%D7%95%D7%9F-%D7%98%D7%99%D7%A6%27%D7%9E%D7%A8%D7%A9) – Brun–Titchmarsh theorem
+* [משפט הארדי-רמנוג'אן](%D7%9E%D7%A9%D7%A4%D7%98-%D7%94%D7%90%D7%A8%D7%93%D7%99-%D7%A8%D7%9E%D7%A0%D7%95%D7%92%27%D7%90%D7%9F) – Hardy–Ramanujan theorem
+* [משפט זיגל-ולפיש](%D7%9E%D7%A9%D7%A4%D7%98-%D7%96%D7%99%D7%92%D7%9C-%D7%95%D7%9C%D7%A4%D7%99%D7%A9) – Siegel–Walfisz theorem
+* [משפט ליניק](%D7%9E%D7%A9%D7%A4%D7%98-%D7%9C%D7%99%D7%A0%D7%99%D7%A7) – Linnik's theorem
+* [משפט צ'ן](%D7%9E%D7%A9%D7%A4%D7%98-%D7%A6%27%D7%9F) – Chen's theorem
+* [נוסחת רימן-פון מנגולדט](%D7%A0%D7%95%D7%A1%D7%97%D7%AA-%D7%A8%D7%99%D7%9E%D7%9F-%D7%A4%D7%95%D7%9F-%D7%9E%D7%A0%D7%92%D7%95%D7%9C%D7%93%D7%98) – Riemann–von Mangoldt formula
+
+### מתמטיקאים אמריקאים
+
+* [ג'פרי לגריאס](%D7%92%27%D7%A4%D7%A8%D7%99-%D7%9C%D7%92%D7%A8%D7%99%D7%90%D7%A1) – Jeffrey Lagarias
+* [הרולד אדוארדס](%D7%94%D7%A8%D7%95%D7%9C%D7%93-%D7%90%D7%93%D7%95%D7%90%D7%A8%D7%93%D7%A1) – Harold Edwards (mathematician)
+* [ויקטור מילר (מתמטיקאי)](%D7%95%D7%99%D7%A7%D7%98%D7%95%D7%A8-%D7%9E%D7%99%D7%9C%D7%A8-%28%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%90%D7%99%29) – Victor S. Miller
+
+### מתמטיקאים אנגלים
+
+* [הרולד דבנפורט](%D7%94%D7%A8%D7%95%D7%9C%D7%93-%D7%93%D7%91%D7%A0%D7%A4%D7%95%D7%A8%D7%98) – Harold Davenport
+
+### מתמטיקאים הולנדים
+
+* [הרמן טה רילה](%D7%94%D7%A8%D7%9E%D7%9F-%D7%98%D7%94-%D7%A8%D7%99%D7%9C%D7%94) – Herman te Riele
+
+### מתמטיקאים פולנים
+
+* [פרנץ מרטנס](%D7%A4%D7%A8%D7%A0%D7%A5-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1) – Franz Mertens
+
+### פונקציות אריתמטיות
+
+* [בעיית המחלקים של דיריכלה](%D7%91%D7%A2%D7%99%D7%99%D7%AA-%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%99%D7%9D-%D7%A9%D7%9C-%D7%93%D7%99%D7%A8%D7%99%D7%9B%D7%9C%D7%94) – Divisor summatory function
+* [מחלק אוניטרי](%D7%9E%D7%97%D7%9C%D7%A7-%D7%90%D7%95%D7%A0%D7%99%D7%98%D7%A8%D7%99) – Unitary divisor
+* [סדר נורמלי של פונקציה אריתמטית](%D7%A1%D7%93%D7%A8-%D7%A0%D7%95%D7%A8%D7%9E%D7%9C%D7%99-%D7%A9%D7%9C-%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%94-%D7%90%D7%A8%D7%99%D7%AA%D7%9E%D7%98%D7%99%D7%AA) – Normal order of an arithmetic function
+* [סכום רמנוג'אן](%D7%A1%D7%9B%D7%95%D7%9D-%D7%A8%D7%9E%D7%A0%D7%95%D7%92%27%D7%90%D7%9F) – Ramanujan's sum
+* [פונקציה אדיטיבית (תורת המספרים)](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%94-%D7%90%D7%93%D7%99%D7%98%D7%99%D7%91%D7%99%D7%AA-%28%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D%29) – Additive function
+* [פונקציית מרטנס](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1) – Mertens function
+* [פונקציית פסי של דדקינד](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%A4%D7%A1%D7%99-%D7%A9%D7%9C-%D7%93%D7%93%D7%A7%D7%99%D7%A0%D7%93) – Dedekind psi function
+* [פונקציית צ'בישב](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%A6%27%D7%91%D7%99%D7%A9%D7%91) – Chebyshev function
+
+### פונקציות זטא
+
+* [השערת הילברט-פוליה](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%94%D7%99%D7%9C%D7%91%D7%A8%D7%98-%D7%A4%D7%95%D7%9C%D7%99%D7%94) – Hilbert–Pólya conjecture
+* [נוסחאות מפורשות לפונקציות L](%D7%A0%D7%95%D7%A1%D7%97%D7%90%D7%95%D7%AA-%D7%9E%D7%A4%D7%95%D7%A8%D7%A9%D7%95%D7%AA-%D7%9C%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%95%D7%AA-L) – Explicit formulae for L-functions
+* [נוסחת רימן-זיגל](%D7%A0%D7%95%D7%A1%D7%97%D7%AA-%D7%A8%D7%99%D7%9E%D7%9F-%D7%96%D7%99%D7%92%D7%9C) – Riemann–Siegel formula
+* [פונקציית Z](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-Z) – Z function
+* [פונקציית אטא של דיריכלה](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%90%D7%98%D7%90-%D7%A9%D7%9C-%D7%93%D7%99%D7%A8%D7%99%D7%9B%D7%9C%D7%94) – Dirichlet eta function
+* [פונקציית התטא של רימן-זיגל](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%94%D7%AA%D7%98%D7%90-%D7%A9%D7%9C-%D7%A8%D7%99%D7%9E%D7%9F-%D7%96%D7%99%D7%92%D7%9C) – Riemann–Siegel theta function
+* [פונקציית זטא הראשונית](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%96%D7%98%D7%90-%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99%D7%AA) – Prime zeta function
+* [פונקציית זטא של הורוויץ](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%96%D7%98%D7%90-%D7%A9%D7%9C-%D7%94%D7%95%D7%A8%D7%95%D7%95%D7%99%D7%A5) – Hurwitz zeta function
+* [פונקציית ריס](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%A8%D7%99%D7%A1) – Riesz function
+* [קבועי סטילטיס](%D7%A7%D7%91%D7%95%D7%A2%D7%99-%D7%A1%D7%98%D7%99%D7%9C%D7%98%D7%99%D7%A1) – Stieltjes constants
+
+### קבועים מתמטיים
+
+* [קבוע לז'נדר](%D7%A7%D7%91%D7%95%D7%A2-%D7%9C%D7%96%27%D7%A0%D7%93%D7%A8) – Legendre's constant
+
+### שונות
+
+* [פונקציית ז'ורדן](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%96%27%D7%95%D7%A8%D7%93%D7%9F) – Jordan's totient function
+* [פרימוריאל](%D7%A4%D7%A8%D7%99%D7%9E%D7%95%D7%A8%D7%99%D7%90%D7%9C) – Primorial
+
+### תורת המספרים
+
+* [אלגוריתם מייסל-להמר](%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D-%D7%9E%D7%99%D7%99%D7%A1%D7%9C-%D7%9C%D7%94%D7%9E%D7%A8) – Meissel–Lehmer algorithm
+* [בעיית הזוגיות (תורת הנפה)](%D7%91%D7%A2%D7%99%D7%99%D7%AA-%D7%94%D7%96%D7%95%D7%92%D7%99%D7%95%D7%AA-%28%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%A0%D7%A4%D7%94%29) – Parity problem
+* [הלמה היסודית של תורת הנפה](%D7%94%D7%9C%D7%9E%D7%94-%D7%94%D7%99%D7%A1%D7%95%D7%93%D7%99%D7%AA-%D7%A9%D7%9C-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%A0%D7%A4%D7%94) – Fundamental lemma of sieve theory
+* [הנפה הגדולה יותר](%D7%94%D7%A0%D7%A4%D7%94-%D7%94%D7%92%D7%93%D7%95%D7%9C%D7%94-%D7%99%D7%95%D7%AA%D7%A8) – Larger sieve
+* [מחזור גאוסי](%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%92%D7%90%D7%95%D7%A1%D7%99) – Gaussian period
+* [נפת טוראן](%D7%A0%D7%A4%D7%AA-%D7%98%D7%95%D7%A8%D7%90%D7%9F) – Turán sieve
+* [שיטת ההיפרבולה של דיריכלה](%D7%A9%D7%99%D7%98%D7%AA-%D7%94%D7%94%D7%99%D7%A4%D7%A8%D7%91%D7%95%D7%9C%D7%94-%D7%A9%D7%9C-%D7%93%D7%99%D7%A8%D7%99%D7%9B%D7%9C%D7%94) – Dirichlet hyperbola method
+
+### תורת המספרים האלגברית
+
+* [בעיית מספר המחלקה](%D7%91%D7%A2%D7%99%D7%99%D7%AA-%D7%9E%D7%A1%D7%A4%D7%A8-%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%94) – Class number problem
+
+### תורת המספרים האנליטית
+
+* [אלגוריתם אודליצקו-שנהאגה](%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D-%D7%90%D7%95%D7%93%D7%9C%D7%99%D7%A6%D7%A7%D7%95-%D7%A9%D7%A0%D7%94%D7%90%D7%92%D7%94) – Odlyzko–Schönhage algorithm
+* [אפס זיגל](%D7%90%D7%A4%D7%A1-%D7%96%D7%99%D7%92%D7%9C) – Siegel zero
+* [הנפה הגדולה](%D7%94%D7%A0%D7%A4%D7%94-%D7%94%D7%92%D7%93%D7%95%D7%9C%D7%94) – Large sieve
+* [השערה H של שינצל](%D7%94%D7%A9%D7%A2%D7%A8%D7%94-H-%D7%A9%D7%9C-%D7%A9%D7%99%D7%A0%D7%A6%D7%9C) – Schinzel's hypothesis H
+* [השערת אליוט-הלברשטם](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%90%D7%9C%D7%99%D7%95%D7%98-%D7%94%D7%9C%D7%91%D7%A8%D7%A9%D7%98%D7%9D) – Elliott–Halberstam conjecture
+* [השערת בייטמן-הורן](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%91%D7%99%D7%99%D7%98%D7%9E%D7%9F-%D7%94%D7%95%D7%A8%D7%9F) – Bateman–Horn conjecture
+* [השערת לינדלף](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%9C%D7%99%D7%A0%D7%93%D7%9C%D7%A3) – Lindelöf hypothesis
+* [השערת מרטנס](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1) – Mertens conjecture
+* [השערת קרמר](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A7%D7%A8%D7%9E%D7%A8) – Cramér's conjecture
+* [זוג להמר](%D7%96%D7%95%D7%92-%D7%9C%D7%94%D7%9E%D7%A8) – Lehmer pair
+* [משפט בראואר-זיגל](%D7%9E%D7%A9%D7%A4%D7%98-%D7%91%D7%A8%D7%90%D7%95%D7%90%D7%A8-%D7%96%D7%99%D7%92%D7%9C) – Brauer–Siegel theorem
+* [נוסחת פרון](%D7%A0%D7%95%D7%A1%D7%97%D7%AA-%D7%A4%D7%A8%D7%95%D7%9F) – Perron's formula
+* [נפת ברון](%D7%A0%D7%A4%D7%AA-%D7%91%D7%A8%D7%95%D7%9F) – Brun sieve
+* [נפת לז'נדר](%D7%A0%D7%A4%D7%AA-%D7%9C%D7%96%27%D7%A0%D7%93%D7%A8) – Legendre sieve
+* [נפת סלברג](%D7%A0%D7%A4%D7%AA-%D7%A1%D7%9C%D7%91%D7%A8%D7%92) – Selberg sieve
+* [סכום קלוסטרמן](%D7%A1%D7%9B%D7%95%D7%9D-%D7%A7%D7%9C%D7%95%D7%A1%D7%98%D7%A8%D7%9E%D7%9F) – Kloosterman sum
+* [קבוע מייסל-מרטנס](%D7%A7%D7%91%D7%95%D7%A2-%D7%9E%D7%99%D7%99%D7%A1%D7%9C-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1) – Meissel–Mertens constant
+* [תורת המספרים האנליטית](%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%A0%D7%9C%D7%99%D7%98%D7%99%D7%AA) – Analytic number theory
+* [תורת הנפה](%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%A0%D7%A4%D7%94) – Sieve theory
+
+## בנייה מחדש
+
+```
+python3 build.py
+```
+
+הסקריפט ממיר כל קובץ `wiki/*.wiki` לדף Markdown ב-[`pages/`](https://github.com/gershonavi/WIKI/tree/main/pages) (דורש pandoc).

@@ -1,0 +1,1 @@
+התוכן מתורגם מוויקיפדיה האנגלית ומופץ ברישיון [CC BY-SA 4.0](https://github.com/gershonavi/WIKI/blob/main/LICENSE-CONTENT.md). הקוד ברישיון [MIT](https://github.com/gershonavi/WIKI/blob/main/LICENSE).
