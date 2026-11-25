@@ -51,8 +51,12 @@
 <a id="fn-2"></a>2. R. Remak, *Über algebraische Zahlkörper mit schwachem Einheitsdefekt*, Compositio Mathematica **12** (1954), pp. 35–80  
 
 ---
+**בקורס:** [שיעור 19: תורת המספרים האלגברית: שדות מספרים, אידיאלים וחבורת המחלקות](19-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA)
+
+
+---
 קטגוריות: [תורת המספרים האלגברית](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA)
 
 
 ---
-<sub>התוכן מופץ ברישיון [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), ואפשר להעתיק אותו בחזרה לוויקיפדיה. [קוד הוויקי של הדף](https://github.com/gershonavi/WIKI/blob/main/wiki/%D7%A9%D7%93%D7%94%20CM.wiki)</sub>
+<sub>מבוסס על הערך [CM-field](https://en.wikipedia.org/wiki/CM-field) בוויקיפדיה האנגלית ([היסטוריית העריכות ומחברים](https://en.wikipedia.org/w/index.php?title=CM-field&action=history)). התוכן מופץ ברישיון [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), ואפשר להעתיק אותו בחזרה לוויקיפדיה. [קוד הוויקי של הדף](https://github.com/gershonavi/WIKI/blob/main/wiki/%D7%A9%D7%93%D7%94%20CM.wiki)</sub>
