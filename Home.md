@@ -13,7 +13,7 @@
 
 **הערה:** לפני העתקת ערך לוויקיפדיה, כדאי לעבור עליו ולוודא שהניסוח והעובדות תואמים את מקורותיו.
 
-## ערכים (146)
+## ערכים (147)
 
 ### אנליזה מרוכבת
 
@@ -203,6 +203,7 @@
 * [השערה H של שינצל](%D7%94%D7%A9%D7%A2%D7%A8%D7%94-H-%D7%A9%D7%9C-%D7%A9%D7%99%D7%A0%D7%A6%D7%9C) – Schinzel's hypothesis H
 * [השערת אליוט-הלברשטם](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%90%D7%9C%D7%99%D7%95%D7%98-%D7%94%D7%9C%D7%91%D7%A8%D7%A9%D7%98%D7%9D) – Elliott–Halberstam conjecture
 * [השערת בייטמן-הורן](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%91%D7%99%D7%99%D7%98%D7%9E%D7%9F-%D7%94%D7%95%D7%A8%D7%9F) – Bateman–Horn conjecture
+* [השערת גילברת'](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%92%D7%99%D7%9C%D7%91%D7%A8%D7%AA%27) – Gilbreath's conjecture
 * [השערת לינדלף](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%9C%D7%99%D7%A0%D7%93%D7%9C%D7%A3) – Lindelöf hypothesis
 * [השערת מרטנס](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1) – Mertens conjecture
 * [השערת קרמר](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A7%D7%A8%D7%9E%D7%A8) – Cramér's conjecture
