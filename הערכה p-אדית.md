@@ -193,7 +193,7 @@ d \colon \mathbb Q \times \mathbb Q \to \mathbb R_{\ge 0},\qquad d(r,s) = |r-s|_
 <a id="fn-5"></a>5. M. R. Murty, *Problems in Analytic Number Theory*, Graduate Texts in Mathematics **206**, Springer, New York, 2001, pp. 147–148  
 
 ---
-**בקורס:** [שיעור 19: תורת המספרים האלגברית: שדות מספרים, אידיאלים וחבורת המחלקות (בכתיבה)](%D7%A7%D7%95%D7%A8%D7%A1)
+**בקורס:** [שיעור 19: תורת המספרים האלגברית: שדות מספרים, אידיאלים וחבורת המחלקות](19-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA)
 
 
 ---
