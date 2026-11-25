@@ -41,7 +41,7 @@ L(s, \pi) = \prod_p \prod_{i=1}^n \left(1 - \alpha_{i,p}\,p^{-s}\right)^{-1}
 <a id="fn-4"></a>4. S. Gelbart, F. Shahidi, *Analytic Properties of Automorphic L-functions*, Perspectives in Mathematics **6**, Academic Press, 1988  
 
 ---
-**בקורס:** [שיעור 20: תבניות אוטומורפיות ותוכנית לנגלנדס (בכתיבה)](%D7%A7%D7%95%D7%A8%D7%A1)
+**בקורס:** [שיעור 23: תבניות אוטומורפיות ותוכנית לנגלנדס (בכתיבה)](%D7%A7%D7%95%D7%A8%D7%A1)
 
 
 ---

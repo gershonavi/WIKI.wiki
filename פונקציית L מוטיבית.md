@@ -26,7 +26,7 @@
 <a id="fn-4"></a>4. P. Deligne, *Valeurs de fonctions L et périodes d'intégrales*, in: A. Borel, W. Casselman (eds.), Automorphic Forms, Representations, and L-Functions, Proc. Sympos. Pure Math. **33**, part 2, AMS, 1979, pp. 313–346  
 
 ---
-**בקורס:** [שיעור 20: תבניות אוטומורפיות ותוכנית לנגלנדס (בכתיבה)](%D7%A7%D7%95%D7%A8%D7%A1)
+**בקורס:** [שיעור 23: תבניות אוטומורפיות ותוכנית לנגלנדס (בכתיבה)](%D7%A7%D7%95%D7%A8%D7%A1)
 
 
 ---
