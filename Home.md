@@ -3,6 +3,8 @@
 
 **[לקורס: תורת המספרים בעברית, לפי סדר הלימוד](%D7%A7%D7%95%D7%A8%D7%A1)**
 
+**[קורס משלים: שיטות הוכחה בתורת המספרים](%D7%A9%D7%99%D7%98%D7%95%D7%AA-%D7%94%D7%95%D7%9B%D7%97%D7%94)** – אינדוקציה, שלילה, שובך היונים, ירידה אינסופית ועוד, עם דוגמאות פשוטות ואיור לכל דוגמה.
+
 כל ערך מופיע פעמיים: כדף לקריאה בתיקייה [`pages/`](https://github.com/gershonavi/WIKI/tree/main/pages), וכקוד ויקי בתיקייה [`wiki/`](https://github.com/gershonavi/WIKI/tree/main/wiki) שאפשר להעתיק ישירות לוויקיפדיה.
 
 **רישיון:** התוכן ברישיון [CC BY-SA 4.0](https://github.com/gershonavi/WIKI/blob/main/LICENSE-CONTENT.md), כמו ויקיפדיה, כך שכל אחד רשאי להעתיק אותו בחזרה לוויקיפדיה עם ציון המקור. הקוד (סקריפט ההמרה) ברישיון [MIT](https://github.com/gershonavi/WIKI/blob/main/LICENSE).
