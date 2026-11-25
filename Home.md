@@ -197,7 +197,7 @@
 * [זוג להמר](%D7%96%D7%95%D7%92-%D7%9C%D7%94%D7%9E%D7%A8) – Lehmer pair
 * [מספר חלק](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%97%D7%9C%D7%A7) – Smooth number
 * [משפט בראואר-זיגל](%D7%9E%D7%A9%D7%A4%D7%98-%D7%91%D7%A8%D7%90%D7%95%D7%90%D7%A8-%D7%96%D7%99%D7%92%D7%9C) – Brauer–Siegel theorem
-* [משפט מאייר](%D7%9E%D7%A9%D7%A4%D7%98-%D7%9E%D7%90%D7%99%D7%99%D7%A8)
+* [משפט מאייר](%D7%9E%D7%A9%D7%A4%D7%98-%D7%9E%D7%90%D7%99%D7%99%D7%A8) – Maier's theorem
 * [נוסחת פרון](%D7%A0%D7%95%D7%A1%D7%97%D7%AA-%D7%A4%D7%A8%D7%95%D7%9F) – Perron's formula
 * [נפת ברון](%D7%A0%D7%A4%D7%AA-%D7%91%D7%A8%D7%95%D7%9F) – Brun sieve
 * [נפת לז'נדר](%D7%A0%D7%A4%D7%AA-%D7%9C%D7%96%27%D7%A0%D7%93%D7%A8) – Legendre sieve
