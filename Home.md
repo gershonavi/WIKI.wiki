@@ -51,7 +51,7 @@
 * [השערת אופרמן](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%90%D7%95%D7%A4%D7%A8%D7%9E%D7%9F) – Oppermann's conjecture
 * [השערת ברוקאר](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%91%D7%A8%D7%95%D7%A7%D7%90%D7%A8) – Brocard's conjecture
 * [השערת גרים](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%92%D7%A8%D7%99%D7%9D) – Grimm's conjecture
-* [השערת האחות בייטר](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%94%D7%90%D7%97%D7%95%D7%AA-%D7%91%D7%99%D7%99%D7%98%D7%A8)
+* [השערת האחות בייטר](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%94%D7%90%D7%97%D7%95%D7%AA-%D7%91%D7%99%D7%99%D7%98%D7%A8) – Sister Beiter conjecture
 * [השערת למואן](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%9C%D7%9E%D7%95%D7%90%D7%9F) – Lemoine's conjecture
 * [השערת פירוזבח](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A4%D7%99%D7%A8%D7%95%D7%96%D7%91%D7%97) – Firoozbakht's conjecture
 * [מספר פורצ'ן](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A4%D7%95%D7%A8%D7%A6%27%D7%9F) – Fortunate number
