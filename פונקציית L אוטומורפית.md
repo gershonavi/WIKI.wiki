@@ -74,7 +74,7 @@ L(s, \pi, r) = \epsilon(s, \pi, r)\, L(1 - s, \pi, r^\vee),
 <a id="fn-4"></a>4. R. Godement, H. Jacquet, *Zeta Functions of Simple Algebras*, Lecture Notes in Mathematics **260**, Springer, 1972  
 
 ---
-**בקורס:** [שיעור 23: תבניות אוטומורפיות ותוכנית לנגלנדס (בכתיבה)](%D7%A7%D7%95%D7%A8%D7%A1)
+**בקורס:** [שיעור 23: תבניות אוטומורפיות ותוכנית לנגלנדס](23-%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA-%D7%9C%D7%A0%D7%92%D7%9C%D7%A0%D7%93%D7%A1)
 
 
 ---
