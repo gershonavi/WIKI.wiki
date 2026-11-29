@@ -403,7 +403,7 @@
 * [מספר קנדל](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A7%D7%A0%D7%93%D7%9C) – Knödel number
 * [מספר קנינגהם](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A7%D7%A0%D7%99%D7%A0%D7%92%D7%94%D7%9D) – Cunningham number
 * [מספר רגולרי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A8%D7%92%D7%95%D7%9C%D7%A8%D7%99) – Regular number
-* [מספר שאינו יתר](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A9%D7%90%D7%99%D7%A0%D7%95-%D7%99%D7%AA%D7%A8)
+* [מספר שאינו יתר](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A9%D7%90%D7%99%D7%A0%D7%95-%D7%99%D7%AA%D7%A8) – Nonhypotenuse number
 * [מספר ת'אבת](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%AA%27%D7%90%D7%91%D7%AA) – Thabit number
 * [מספרי יעקובסטל](%D7%9E%D7%A1%D7%A4%D7%A8%D7%99-%D7%99%D7%A2%D7%A7%D7%95%D7%91%D7%A1%D7%98%D7%9C) – Jacobsthal number
 * [מספרי לאונרדו](%D7%9E%D7%A1%D7%A4%D7%A8%D7%99-%D7%9C%D7%90%D7%95%D7%A0%D7%A8%D7%93%D7%95) – Leonardo number
