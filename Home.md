@@ -411,7 +411,7 @@
 * [סדרת ביטי](%D7%A1%D7%93%D7%A8%D7%AA-%D7%91%D7%99%D7%98%D7%99) – Beatty sequence
 * [סדרת ברנד](%D7%A1%D7%93%D7%A8%D7%AA-%D7%91%D7%A8%D7%A0%D7%93) – Behrend sequence
 * [סדרת גבל](%D7%A1%D7%93%D7%A8%D7%AA-%D7%92%D7%91%D7%9C) – Göbel's sequence
-* [סדרת גולד](%D7%A1%D7%93%D7%A8%D7%AA-%D7%92%D7%95%D7%9C%D7%93)
+* [סדרת גולד](%D7%A1%D7%93%D7%A8%D7%AA-%D7%92%D7%95%D7%9C%D7%93) – Gould's sequence
 * [סדרת גולומב](%D7%A1%D7%93%D7%A8%D7%AA-%D7%92%D7%95%D7%9C%D7%95%D7%9E%D7%91) – Golomb sequence
 * [סדרת גייסווייט](%D7%A1%D7%93%D7%A8%D7%AA-%D7%92%D7%99%D7%99%D7%A1%D7%95%D7%95%D7%99%D7%99%D7%98) – Gijswijt's sequence
 * [סדרת דוצ'י](%D7%A1%D7%93%D7%A8%D7%AA-%D7%93%D7%95%D7%A6%27%D7%99) – Ducci sequence
