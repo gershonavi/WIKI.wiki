@@ -232,8 +232,12 @@ y=e^{W_{-1}(x\ln x)}
 <a id="fn-8"></a>8. בערך האנגלי מובאת כדוגמה הנקודה $`x=1/\sqrt[3]{-2}`$, $`y=-2/\sqrt[3]{-2}`$, שמתקבלת מההצגה הפרמטרית עם $`v=-2`$. אבל כאן $`x=-2^{-1/3}\lt0`$ ו-$`y=2^{2/3}`$ אי-רציונלי, ולכן $`x^y`$ אינו מספר ממשי. ההצגה הפרמטרית אינה תקפה עבור $`v\lt0`$, כי בגזירתה העלינו בחזקת $`1/x`$.  
 
 ---
+**בקורס:** [שיעור 8: משוואות דיופנטיות וסכומי ריבועים](08-%D7%9E%D7%A9%D7%95%D7%95%D7%90%D7%95%D7%AA-%D7%93%D7%99%D7%95%D7%A4%D7%A0%D7%98%D7%99%D7%95%D7%AA)
+
+
+---
 קטגוריות: [משוואות דיופנטיות](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%9E%D7%A9%D7%95%D7%95%D7%90%D7%95%D7%AA-%D7%93%D7%99%D7%95%D7%A4%D7%A0%D7%98%D7%99%D7%95%D7%AA)
 
 
 ---
-<sub>התוכן מופץ ברישיון [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), ואפשר להעתיק אותו בחזרה לוויקיפדיה. [קוד הוויקי של הדף](https://github.com/gershonavi/WIKI/blob/main/wiki/%D7%94%D7%9E%D7%A9%D7%95%D7%95%D7%90%D7%94%20x%5Ey%3Dy%5Ex.wiki)</sub>
+<sub>מבוסס על הערך [Equation xy = yx](https://en.wikipedia.org/wiki/Equation_xy_%3D_yx) בוויקיפדיה האנגלית ([היסטוריית העריכות ומחברים](https://en.wikipedia.org/w/index.php?title=Equation_xy_%3D_yx&action=history)). התוכן מופץ ברישיון [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), ואפשר להעתיק אותו בחזרה לוויקיפדיה. [קוד הוויקי של הדף](https://github.com/gershonavi/WIKI/blob/main/wiki/%D7%94%D7%9E%D7%A9%D7%95%D7%95%D7%90%D7%94%20x%5Ey%3Dy%5Ex.wiki)</sub>
