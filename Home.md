@@ -403,7 +403,7 @@
 * [מספר סטרובוגרמטי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A1%D7%98%D7%A8%D7%95%D7%91%D7%95%D7%92%D7%A8%D7%9E%D7%98%D7%99) – Strobogrammatic number
 * [מספר סכום-מכפלה](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A1%D7%9B%D7%95%D7%9D-%D7%9E%D7%9B%D7%A4%D7%9C%D7%94) – Sum-product number
 * [מספר עצמי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A2%D7%A6%D7%9E%D7%99) – Self number
-* [מספר עצרתי-משולשי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A2%D7%A6%D7%A8%D7%AA%D7%99-%D7%9E%D7%A9%D7%95%D7%9C%D7%A9%D7%99)
+* [מספר עצרתי-משולשי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A2%D7%A6%D7%A8%D7%AA%D7%99-%D7%9E%D7%A9%D7%95%D7%9C%D7%A9%D7%99) – Factoriangular number
 * [מספר עתיר טוטיינט](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A2%D7%AA%D7%99%D7%A8-%D7%98%D7%95%D7%98%D7%99%D7%99%D7%A0%D7%98) – Highly totient number
 * [מספר עתיר קוטוטיינט](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A2%D7%AA%D7%99%D7%A8-%D7%A7%D7%95%D7%98%D7%95%D7%98%D7%99%D7%99%D7%A0%D7%98) – Highly cototient number
 * [מספר פסאודו-משוכלל ראשוני](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A4%D7%A1%D7%90%D7%95%D7%93%D7%95-%D7%9E%D7%A9%D7%95%D7%9B%D7%9C%D7%9C-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99) – Primary pseudoperfect number
