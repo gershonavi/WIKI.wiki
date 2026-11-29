@@ -416,7 +416,7 @@
 * [סדרת סטנלי](%D7%A1%D7%93%D7%A8%D7%AA-%D7%A1%D7%98%D7%A0%D7%9C%D7%99) – Stanley sequence
 * [סדרת פיבונאצ'י אקראית](%D7%A1%D7%93%D7%A8%D7%AA-%D7%A4%D7%99%D7%91%D7%95%D7%A0%D7%90%D7%A6%27%D7%99-%D7%90%D7%A7%D7%A8%D7%90%D7%99%D7%AA) – Random Fibonacci sequence
 * [סדרת קולקוסקי](%D7%A1%D7%93%D7%A8%D7%AA-%D7%A7%D7%95%D7%9C%D7%A7%D7%95%D7%A1%D7%A7%D7%99) – Kolakoski sequence
-* [סדרת רקמאן](%D7%A1%D7%93%D7%A8%D7%AA-%D7%A8%D7%A7%D7%9E%D7%90%D7%9F)
+* [סדרת רקמאן](%D7%A1%D7%93%D7%A8%D7%AA-%D7%A8%D7%A7%D7%9E%D7%90%D7%9F) – Recamán's sequence
 * [עץ קלקין–וילף](%D7%A2%D7%A5-%D7%A7%D7%9C%D7%A7%D7%99%D7%9F%E2%80%93%D7%95%D7%99%D7%9C%D7%A3) – Calkin–Wilf tree
 * [עצרת מתחלפת](%D7%A2%D7%A6%D7%A8%D7%AA-%D7%9E%D7%AA%D7%97%D7%9C%D7%A4%D7%AA) – Alternating factorial
 * [עקשנות של מספר](%D7%A2%D7%A7%D7%A9%D7%A0%D7%95%D7%AA-%D7%A9%D7%9C-%D7%9E%D7%A1%D7%A4%D7%A8) – Persistence of a number
