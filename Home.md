@@ -382,7 +382,7 @@
 * [מספר מרטנס](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1) – Meertens number
 * [מספר מרסן כפול](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A8%D7%A1%D7%9F-%D7%9B%D7%A4%D7%95%D7%9C) – Double Mersenne number
 * [מספר משוכלל אוניטרי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A9%D7%95%D7%9B%D7%9C%D7%9C-%D7%90%D7%95%D7%A0%D7%99%D7%98%D7%A8%D7%99) – Unitary perfect number
-* [מספר מתועב](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%AA%D7%95%D7%A2%D7%91)
+* [מספר מתועב](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%AA%D7%95%D7%A2%D7%91) – Odious number
 * [מספר נוח](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A0%D7%95%D7%97) – Amenable number
 * [מספר נרקיסיסטי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A0%D7%A8%D7%A7%D7%99%D7%A1%D7%99%D7%A1%D7%98%D7%99) – Narcissistic number
 * [מספר סכום-מכפלה](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A1%D7%9B%D7%95%D7%9D-%D7%9E%D7%9B%D7%A4%D7%9C%D7%94) – Sum-product number
