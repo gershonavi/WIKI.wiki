@@ -58,7 +58,7 @@
 * [השערת המתאם הזוגי של מונטגומרי](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%94%D7%9E%D7%AA%D7%90%D7%9D-%D7%94%D7%96%D7%95%D7%92%D7%99-%D7%A9%D7%9C-%D7%9E%D7%95%D7%A0%D7%98%D7%92%D7%95%D7%9E%D7%A8%D7%99) – Montgomery's pair correlation conjecture
 * [השערת ניומן](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A0%D7%99%D7%95%D7%9E%D7%9F) – Newman's conjecture
 * [השערת פוליניאק](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A4%D7%95%D7%9C%D7%99%D7%A0%D7%99%D7%90%D7%A7) – Polignac's conjecture
-* [השערת שפירו](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A9%D7%A4%D7%99%D7%A8%D7%95)
+* [השערת שפירו](%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A9%D7%A4%D7%99%D7%A8%D7%95) – Szpiro's conjecture
 * [חבורה למחצה 3x+1](%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%9C%D7%9E%D7%97%D7%A6%D7%94-3x%2B1) – 3x + 1 semigroup
 * [מספר אידוניאלי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%90%D7%99%D7%93%D7%95%D7%A0%D7%99%D7%90%D7%9C%D7%99) – Idoneal number
 * [מערכת מכסה](%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%9E%D7%9B%D7%A1%D7%94) – Covering system
