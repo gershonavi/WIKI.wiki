@@ -348,7 +348,7 @@
 * [סדרת ביטי](%D7%A1%D7%93%D7%A8%D7%AA-%D7%91%D7%99%D7%98%D7%99) – Beatty sequence
 * [סדרת דוצ'י](%D7%A1%D7%93%D7%A8%D7%AA-%D7%93%D7%95%D7%A6%27%D7%99) – Ducci sequence
 * [סדרת התחלקות אליפטית](%D7%A1%D7%93%D7%A8%D7%AA-%D7%94%D7%AA%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%90%D7%9C%D7%99%D7%A4%D7%98%D7%99%D7%AA) – Elliptic divisibility sequence
-* [סדרת להטוטן](%D7%A1%D7%93%D7%A8%D7%AA-%D7%9C%D7%94%D7%98%D7%95%D7%98%D7%9F)
+* [סדרת להטוטן](%D7%A1%D7%93%D7%A8%D7%AA-%D7%9C%D7%94%D7%98%D7%95%D7%98%D7%9F) – Juggler sequence
 * [סדרת להמר](%D7%A1%D7%93%D7%A8%D7%AA-%D7%9C%D7%94%D7%9E%D7%A8) – Lehmer sequence
 * [סדרת מוזר–דה בריין](%D7%A1%D7%93%D7%A8%D7%AA-%D7%9E%D7%95%D7%96%D7%A8%E2%80%93%D7%93%D7%94-%D7%91%D7%A8%D7%99%D7%99%D7%9F) – Moser–de Bruijn sequence
 * [סדרת מיאן–צ'אולה](%D7%A1%D7%93%D7%A8%D7%AA-%D7%9E%D7%99%D7%90%D7%9F%E2%80%93%D7%A6%27%D7%90%D7%95%D7%9C%D7%94) – Mian–Chowla sequence
