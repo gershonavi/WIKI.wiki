@@ -258,7 +258,7 @@
 * [משפט וולסטנהולם](%D7%9E%D7%A9%D7%A4%D7%98-%D7%95%D7%95%D7%9C%D7%A1%D7%98%D7%A0%D7%94%D7%95%D7%9C%D7%9D) – Wolstenholme's theorem
 * [משפט ונטיגם](%D7%9E%D7%A9%D7%A4%D7%98-%D7%95%D7%A0%D7%98%D7%99%D7%92%D7%9D) – Vantieghems theorem
 * [משפט זיגל-ולפיש](%D7%9E%D7%A9%D7%A4%D7%98-%D7%96%D7%99%D7%92%D7%9C-%D7%95%D7%9C%D7%A4%D7%99%D7%A9) – Siegel–Walfisz theorem
-* [משפט זיגמונדי](%D7%9E%D7%A9%D7%A4%D7%98-%D7%96%D7%99%D7%92%D7%9E%D7%95%D7%A0%D7%93%D7%99)
+* [משפט זיגמונדי](%D7%9E%D7%A9%D7%A4%D7%98-%D7%96%D7%99%D7%92%D7%9E%D7%95%D7%A0%D7%93%D7%99) – Zsigmondy's theorem
 * [משפט טאנל](%D7%9E%D7%A9%D7%A4%D7%98-%D7%98%D7%90%D7%A0%D7%9C) – Tunnell's theorem
 * [משפט טיידמן](%D7%9E%D7%A9%D7%A4%D7%98-%D7%98%D7%99%D7%99%D7%93%D7%9E%D7%9F) – Tijdeman's theorem
 * [משפט יורקט-ריכרט](%D7%9E%D7%A9%D7%A4%D7%98-%D7%99%D7%95%D7%A8%D7%A7%D7%98-%D7%A8%D7%99%D7%9B%D7%A8%D7%98) – Jurkat–Richert theorem
