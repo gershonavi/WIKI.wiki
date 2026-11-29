@@ -644,7 +644,7 @@
 * [סכום דדקינד](%D7%A1%D7%9B%D7%95%D7%9D-%D7%93%D7%93%D7%A7%D7%99%D7%A0%D7%93) – Dedekind sum
 * [סכום ספרות](%D7%A1%D7%9B%D7%95%D7%9D-%D7%A1%D7%A4%D7%A8%D7%95%D7%AA) – Digit sum
 * [פונקציית עזר](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%A2%D7%96%D7%A8) – Auxiliary function
-* [פירוק אוריפיי](%D7%A4%D7%99%D7%A8%D7%95%D7%A7-%D7%90%D7%95%D7%A8%D7%99%D7%A4%D7%99%D7%99)
+* [פירוק אוריפיי](%D7%A4%D7%99%D7%A8%D7%95%D7%A7-%D7%90%D7%95%D7%A8%D7%99%D7%A4%D7%99%D7%99) – Aurifeuillean factorization
 * [קפיצת ויאטה](%D7%A7%D7%A4%D7%99%D7%A6%D7%AA-%D7%95%D7%99%D7%90%D7%98%D7%94) – Vieta jumping
 * [שיטת ההיפרבולה של דיריכלה](%D7%A9%D7%99%D7%98%D7%AA-%D7%94%D7%94%D7%99%D7%A4%D7%A8%D7%91%D7%95%D7%9C%D7%94-%D7%A9%D7%9C-%D7%93%D7%99%D7%A8%D7%99%D7%9B%D7%9C%D7%94) – Dirichlet hyperbola method
 
