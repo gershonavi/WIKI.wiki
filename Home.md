@@ -437,7 +437,7 @@
 * [פונקציה כפלית לחלוטין](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%94-%D7%9B%D7%A4%D7%9C%D7%99%D7%AA-%D7%9C%D7%97%D7%9C%D7%95%D7%98%D7%99%D7%9F) – Completely multiplicative function
 * [פונקציית הדלתא של הולי](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%94%D7%93%D7%9C%D7%AA%D7%90-%D7%A9%D7%9C-%D7%94%D7%95%D7%9C%D7%99) – Hooley's delta function
 * [פונקציית הטאו של רמנוג'אן](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%94%D7%98%D7%90%D7%95-%D7%A9%D7%9C-%D7%A8%D7%9E%D7%A0%D7%95%D7%92%27%D7%90%D7%9F) – Ramanujan tau function
-* [פונקציית הסרגל](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%94%D7%A1%D7%A8%D7%92%D7%9C)
+* [פונקציית הסרגל](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%94%D7%A1%D7%A8%D7%92%D7%9C) – Ruler function
 * [פונקציית ז'ורדן](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%96%27%D7%95%D7%A8%D7%93%D7%9F) – Jordan's totient function
 * [פונקציית מרטנס](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1) – Mertens function
 * [פונקציית פסי של דדקינד](%D7%A4%D7%95%D7%A0%D7%A7%D7%A6%D7%99%D7%99%D7%AA-%D7%A4%D7%A1%D7%99-%D7%A9%D7%9C-%D7%93%D7%93%D7%A7%D7%99%D7%A0%D7%93) – Dedekind psi function
