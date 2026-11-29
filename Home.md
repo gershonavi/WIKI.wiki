@@ -417,7 +417,7 @@
 * [מספר שווה-ספרות](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A9%D7%95%D7%95%D7%94-%D7%A1%D7%A4%D7%A8%D7%95%D7%AA) – Equidigital number
 * [מספר שטרמר](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A9%D7%98%D7%A8%D7%9E%D7%A8) – Størmer number
 * [מספר ת'אבת](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%AA%27%D7%90%D7%91%D7%AA) – Thabit number
-* [מספרי הרמיט](%D7%9E%D7%A1%D7%A4%D7%A8%D7%99-%D7%94%D7%A8%D7%9E%D7%99%D7%98)
+* [מספרי הרמיט](%D7%9E%D7%A1%D7%A4%D7%A8%D7%99-%D7%94%D7%A8%D7%9E%D7%99%D7%98) – Hermite number
 * [מספרי יעקובסטל](%D7%9E%D7%A1%D7%A4%D7%A8%D7%99-%D7%99%D7%A2%D7%A7%D7%95%D7%91%D7%A1%D7%98%D7%9C) – Jacobsthal number
 * [מספרי לאונרדו](%D7%9E%D7%A1%D7%A4%D7%A8%D7%99-%D7%9C%D7%90%D7%95%D7%A0%D7%A8%D7%93%D7%95) – Leonardo number
 * [מספרי פרן](%D7%9E%D7%A1%D7%A4%D7%A8%D7%99-%D7%A4%D7%A8%D7%9F) – Perrin number
