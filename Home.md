@@ -331,7 +331,7 @@
 * [מספר לוקאס–קרמייקל](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9C%D7%95%D7%A7%D7%90%D7%A1%E2%80%93%D7%A7%D7%A8%D7%9E%D7%99%D7%99%D7%A7%D7%9C) – Lucas–Carmichael number
 * [מספר מחוספס](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%97%D7%95%D7%A1%D7%A4%D7%A1) – Rough number
 * [מספר מעשי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A2%D7%A9%D7%99) – Practical number
-* [מספר מרטנס](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1)
+* [מספר מרטנס](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A8%D7%98%D7%A0%D7%A1) – Meertens number
 * [מספר מרסן כפול](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A8%D7%A1%D7%9F-%D7%9B%D7%A4%D7%95%D7%9C) – Double Mersenne number
 * [מספר משוכלל אוניטרי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A9%D7%95%D7%9B%D7%9C%D7%9C-%D7%90%D7%95%D7%A0%D7%99%D7%98%D7%A8%D7%99) – Unitary perfect number
 * [מספר נרקיסיסטי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A0%D7%A8%D7%A7%D7%99%D7%A1%D7%99%D7%A1%D7%98%D7%99) – Narcissistic number
