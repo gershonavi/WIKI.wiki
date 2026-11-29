@@ -616,7 +616,7 @@
 * [משפט שניידר–לאנג](%D7%9E%D7%A9%D7%A4%D7%98-%D7%A9%D7%A0%D7%99%D7%99%D7%93%D7%A8%E2%80%93%D7%9C%D7%90%D7%A0%D7%92) – Schneider–Lang theorem
 * [משפט תת-המרחב](%D7%9E%D7%A9%D7%A4%D7%98-%D7%AA%D7%AA-%D7%94%D7%9E%D7%A8%D7%97%D7%91) – Subspace theorem
 * [סדרה שוות-התפלגות](%D7%A1%D7%93%D7%A8%D7%94-%D7%A9%D7%95%D7%95%D7%AA-%D7%94%D7%AA%D7%A4%D7%9C%D7%92%D7%95%D7%AA) – Equidistributed sequence
-* [סוגרי גאוס](%D7%A1%D7%95%D7%92%D7%A8%D7%99-%D7%92%D7%90%D7%95%D7%A1)
+* [סוגרי גאוס](%D7%A1%D7%95%D7%92%D7%A8%D7%99-%D7%92%D7%90%D7%95%D7%A1) – Gaussian brackets
 * [ספקטרום מרקוב](%D7%A1%D7%A4%D7%A7%D7%98%D7%A8%D7%95%D7%9D-%D7%9E%D7%A8%D7%A7%D7%95%D7%91) – Markov spectrum
 * [עץ שטרן–ברוקו](%D7%A2%D7%A5-%D7%A9%D7%98%D7%A8%D7%9F%E2%80%93%D7%91%D7%A8%D7%95%D7%A7%D7%95) – Stern–Brocot tree
 * [קונטיננט (מתמטיקה)](%D7%A7%D7%95%D7%A0%D7%98%D7%99%D7%A0%D7%A0%D7%98-%28%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94%29) – Continuant (mathematics)
