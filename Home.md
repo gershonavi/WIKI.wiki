@@ -256,7 +256,7 @@
 * [מספר משושה](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A9%D7%95%D7%A9%D7%94) – Hexagonal number
 * [מספר מתומן](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%AA%D7%95%D7%9E%D7%9F) – Octagonal number
 * [מספר מתומן ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%AA%D7%95%D7%9E%D7%9F-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered octagonal number
-* [מספר מתושע](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%AA%D7%95%D7%A9%D7%A2)
+* [מספר מתושע](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%AA%D7%95%D7%A9%D7%A2) – Nonagonal number
 * [מספר מתושע ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%AA%D7%95%D7%A9%D7%A2-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered nonagonal number
 * [מספר פאוני ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A4%D7%90%D7%95%D7%A0%D7%99-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered polyhedral number
 * [מספר צורני](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A6%D7%95%D7%A8%D7%A0%D7%99) – Figurate number
