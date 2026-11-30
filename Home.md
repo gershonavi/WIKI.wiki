@@ -191,7 +191,7 @@
 * [האלגוריתם של צ'יפולה](%D7%94%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D-%D7%A9%D7%9C-%D7%A6%27%D7%99%D7%A4%D7%95%D7%9C%D7%94) – Cipolla's algorithm
 * [הוכחות של המשפט הקטן של פרמה](%D7%94%D7%95%D7%9B%D7%97%D7%95%D7%AA-%D7%A9%D7%9C-%D7%94%D7%9E%D7%A9%D7%A4%D7%98-%D7%94%D7%A7%D7%98%D7%9F-%D7%A9%D7%9C-%D7%A4%D7%A8%D7%9E%D7%94) – Proofs of Fermat's little theorem
 * [הכפל של קוחנסקי](%D7%94%D7%9B%D7%A4%D7%9C-%D7%A9%D7%9C-%D7%A7%D7%95%D7%97%D7%A0%D7%A1%D7%A7%D7%99) – Kochanski multiplication
-* [הלמה של זולוטרב](%D7%94%D7%9C%D7%9E%D7%94-%D7%A9%D7%9C-%D7%96%D7%95%D7%9C%D7%95%D7%98%D7%A8%D7%91)
+* [הלמה של זולוטרב](%D7%94%D7%9C%D7%9E%D7%94-%D7%A9%D7%9C-%D7%96%D7%95%D7%9C%D7%95%D7%98%D7%A8%D7%91) – Zolotarev's lemma
 * [העלאה בחזקה מודולרית](%D7%94%D7%A2%D7%9C%D7%90%D7%94-%D7%91%D7%97%D7%96%D7%A7%D7%94-%D7%9E%D7%95%D7%93%D7%95%D7%9C%D7%A8%D7%99%D7%AA) – Modular exponentiation
 * [חבורה אפינית לפי מחלקות שארית](%D7%97%D7%91%D7%95%D7%A8%D7%94-%D7%90%D7%A4%D7%99%D7%A0%D7%99%D7%AA-%D7%9C%D7%A4%D7%99-%D7%9E%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%A9%D7%90%D7%A8%D7%99%D7%AA) – Residue-class-wise affine group
 * [חבורת הקרקטרים](%D7%97%D7%91%D7%95%D7%A8%D7%AA-%D7%94%D7%A7%D7%A8%D7%A7%D7%98%D7%A8%D7%99%D7%9D) – Character group
