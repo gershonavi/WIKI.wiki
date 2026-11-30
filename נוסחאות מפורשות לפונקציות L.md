@@ -201,7 +201,7 @@ g(u) = \sum_{n=1}^\infty \Lambda(n) \left[ \delta(u+\ln n) + \delta(u-\ln n) \ri
 <a id="fn-10"></a>10. Ralf Meyer, *On a representation of the idele class group related to primes and zeros of L-functions*, Duke Mathematical Journal **127** (2005), no. 3, pp. 519–595, [<doi:10.1215/s0012-7094-04-12734-4>](https://doi.org/10.1215/s0012-7094-04-12734-4)  
 
 ---
-**בקורס:** [שיעור 12: משפט המספרים הראשוניים ואפסי זטא](12-%D7%9E%D7%A9%D7%A4%D7%98-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99%D7%99%D7%9D)
+**בקורס:** [שיעור 12: משפט המספרים הראשוניים ואפסי זטא](12-%D7%9E%D7%A9%D7%A4%D7%98-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99%D7%99%D7%9D) · [שיעור 12א: כלים לקריאת מאמרים על השערת רימן](12%D7%90-%D7%9B%D7%9C%D7%99%D7%9D-%D7%9C%D7%9E%D7%90%D7%9E%D7%A8%D7%99%D7%9D-%D7%A2%D7%9C-%D7%94%D7%A9%D7%A2%D7%A8%D7%AA-%D7%A8%D7%99%D7%9E%D7%9F)
 
 
 ---
