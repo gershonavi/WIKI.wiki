@@ -792,6 +792,7 @@
 * [חוק ההרכבה של גאוס](%D7%97%D7%95%D7%A7-%D7%94%D7%94%D7%A8%D7%9B%D7%91%D7%94-%D7%A9%D7%9C-%D7%92%D7%90%D7%95%D7%A1) – Gauss composition law
 * [מספר המחלקות של הורוויץ](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%94%D7%9E%D7%97%D7%9C%D7%A7%D7%95%D7%AA-%D7%A9%D7%9C-%D7%94%D7%95%D7%A8%D7%95%D7%95%D7%99%D7%A5) – Hurwitz class number
 * [משפט ויט](%D7%9E%D7%A9%D7%A4%D7%98-%D7%95%D7%99%D7%98) – Witt's theorem
+* [משפט מאייר](%D7%9E%D7%A9%D7%A4%D7%98-%D7%9E%D7%90%D7%99%D7%99%D7%A8) – Maier's theorem
 * [נוסחת המסה של סמית'–מינקובסקי–זיגל](%D7%A0%D7%95%D7%A1%D7%97%D7%AA-%D7%94%D7%9E%D7%A1%D7%94-%D7%A9%D7%9C-%D7%A1%D7%9E%D7%99%D7%AA%27%E2%80%93%D7%9E%D7%99%D7%A0%D7%A7%D7%95%D7%91%D7%A1%D7%A7%D7%99%E2%80%93%D7%96%D7%99%D7%92%D7%9C) – Smith–Minkowski–Siegel mass formula
 * [סריג E8](%D7%A1%D7%A8%D7%99%D7%92-E8) – E8 lattice
 * [סריג אונימודולרי](%D7%A1%D7%A8%D7%99%D7%92-%D7%90%D7%95%D7%A0%D7%99%D7%9E%D7%95%D7%93%D7%95%D7%9C%D7%A8%D7%99) – Unimodular lattice
@@ -973,7 +974,6 @@
 * [משפט גרוסוולד–שניצר](%D7%9E%D7%A9%D7%A4%D7%98-%D7%92%D7%A8%D7%95%D7%A1%D7%95%D7%95%D7%9C%D7%93%E2%80%93%D7%A9%D7%A0%D7%99%D7%A6%D7%A8) – Grosswald–Schnitzer theorem
 * [משפט דזוייה-דרס-טננבאום](%D7%9E%D7%A9%D7%A4%D7%98-%D7%93%D7%96%D7%95%D7%99%D7%99%D7%94-%D7%93%D7%A8%D7%A1-%D7%98%D7%A0%D7%A0%D7%91%D7%90%D7%95%D7%9D) – Deshouillers–Dress–Tenenbaum theorem
 * [משפט הערך הממוצע של וינוגרדוב](%D7%9E%D7%A9%D7%A4%D7%98-%D7%94%D7%A2%D7%A8%D7%9A-%D7%94%D7%9E%D7%9E%D7%95%D7%A6%D7%A2-%D7%A9%D7%9C-%D7%95%D7%99%D7%A0%D7%95%D7%92%D7%A8%D7%93%D7%95%D7%91) – Vinogradov's mean-value theorem
-* [משפט מאייר](%D7%9E%D7%A9%D7%A4%D7%98-%D7%9E%D7%90%D7%99%D7%99%D7%A8) – Maier's theorem
 * [משפט פרידלנדר-איוואניץ](%D7%9E%D7%A9%D7%A4%D7%98-%D7%A4%D7%A8%D7%99%D7%93%D7%9C%D7%A0%D7%93%D7%A8-%D7%90%D7%99%D7%95%D7%95%D7%90%D7%A0%D7%99%D7%A5) – Friedlander–Iwaniec theorem
 * [נוסחת פרון](%D7%A0%D7%95%D7%A1%D7%97%D7%AA-%D7%A4%D7%A8%D7%95%D7%9F) – Perron's formula
 * [נורמת בומביירי](%D7%A0%D7%95%D7%A8%D7%9E%D7%AA-%D7%91%D7%95%D7%9E%D7%91%D7%99%D7%99%D7%A8%D7%99) – Bombieri norm
