@@ -15,7 +15,7 @@
 
 **[קטגוריות ואינדקס ערכים לפי האלף-בית](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%95%D7%AA)**
 
-## ערכים (918)
+## ערכים (921)
 
 כל ערך מופיע כאן תחת הקטגוריה הראשית שלו; ערך יכול להופיע בכמה קטגוריות בדף הקטגוריות.
 
@@ -249,6 +249,7 @@
 * [מספר דודקהדרלי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%93%D7%95%D7%93%D7%A7%D7%94%D7%93%D7%A8%D7%9C%D7%99) – Dodecahedral number
 * [מספר דודקהדרלי ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%93%D7%95%D7%93%D7%A7%D7%94%D7%93%D7%A8%D7%9C%D7%99-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered dodecahedral number
 * [מספר טטרהדרלי ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%98%D7%98%D7%A8%D7%94%D7%93%D7%A8%D7%9C%D7%99-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered tetrahedral number
+* [מספר כוכבי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9B%D7%95%D7%9B%D7%91%D7%99) – Star number
 * [מספר מחומש ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%97%D7%95%D7%9E%D7%A9-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered pentagonal number
 * [מספר מעושר ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A2%D7%95%D7%A9%D7%A8-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered decagonal number
 * [מספר מצולע ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A6%D7%95%D7%9C%D7%A2-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered polygonal number
@@ -262,6 +263,8 @@
 * [מספר מתושע ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%AA%D7%95%D7%A9%D7%A2-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered nonagonal number
 * [מספר סטלה אוקטנגולה](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A1%D7%98%D7%9C%D7%94-%D7%90%D7%95%D7%A7%D7%98%D7%A0%D7%92%D7%95%D7%9C%D7%94) – Stella octangula number
 * [מספר פאוני ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A4%D7%90%D7%95%D7%A0%D7%99-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered polyhedral number
+* [מספר פירמידלי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A4%D7%99%D7%A8%D7%9E%D7%99%D7%93%D7%9C%D7%99)
+* [מספר פנטטופי](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A4%D7%A0%D7%98%D7%98%D7%95%D7%A4%D7%99)
 * [מספר צורני](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A6%D7%95%D7%A8%D7%A0%D7%99) – Figurate number
 * [מספר קובייה ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A7%D7%95%D7%91%D7%99%D7%99%D7%94-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered cube number
 * [מספר ריבועי ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%A8%D7%99%D7%91%D7%95%D7%A2%D7%99-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered square number
