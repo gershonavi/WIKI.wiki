@@ -249,7 +249,7 @@
 * [מספר מחומש ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%97%D7%95%D7%9E%D7%A9-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered pentagonal number
 * [מספר מעושר ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A2%D7%95%D7%A9%D7%A8-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered decagonal number
 * [מספר מצולע ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A6%D7%95%D7%9C%D7%A2-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered polygonal number
-* [מספר משובע](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A9%D7%95%D7%91%D7%A2)
+* [מספר משובע](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A9%D7%95%D7%91%D7%A2) – Heptagonal number
 * [מספר משובע ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A9%D7%95%D7%91%D7%A2-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered heptagonal number
 * [מספר משולשי ממורכז](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A9%D7%95%D7%9C%D7%A9%D7%99-%D7%9E%D7%9E%D7%95%D7%A8%D7%9B%D7%96) – Centered triangular number
 * [מספר משושה](%D7%9E%D7%A1%D7%A4%D7%A8-%D7%9E%D7%A9%D7%95%D7%A9%D7%94) – Hexagonal number
