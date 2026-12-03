@@ -37,6 +37,10 @@
 <a id="fn-1"></a>1. Kalvari, I. ואחרים, Rfam 14: expanded coverage of metagenomic, viral and microRNA families, *Nucleic Acids Research*, 49, D192–D200, 2021, [<doi:10.1093/nar/gkaa1047>](https://doi.org/10.1093/nar/gkaa1047).  
 
 ---
+**בקורס:** [ביואינפורמטיקה, יחידה 32: מבנה RNA ו-RNA שאינו מקודד](I32-%D7%9E%D7%91%D7%A0%D7%94-RNA)
+
+
+---
 קטגוריות: [ביואינפורמטיקה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%91%D7%99%D7%95%D7%90%D7%99%D7%A0%D7%A4%D7%95%D7%A8%D7%9E%D7%98%D7%99%D7%A7%D7%94) · [כלי תוכנה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%9B%D7%9C%D7%99-%D7%AA%D7%95%D7%9B%D7%A0%D7%94)
 
 
