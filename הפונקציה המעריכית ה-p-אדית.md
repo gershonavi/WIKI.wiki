@@ -142,7 +142,7 @@ $`\log_p(1+x)=\sum_{n=1}^\infty\frac{(-1)^{n+1}x^n}{n}`$
 <a id="fn-1"></a>1. <span dir="ltr">J. W. S. Cassels, Local Fields, LMS Student Texts 3, Cambridge University Press (1986), ch. 12; H. Cohen, Number Theory, Volume I, GTM 239, Springer (2007); A. M. Robert, A Course in p-adic Analysis, Springer (2000).</span>  
 
 ---
-**בקורס:** [שיעור 19: תורת המספרים האלגברית: שדות מספרים, אידיאלים וחבורת המחלקות](19-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA)
+**בקורס:** [שיעור 19: תורת המספרים האלגברית – שדות מספרים, אידיאלים וחבורת המחלקות](19-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA) · [שיעור 19: תורת המספרים האלגברית: שדות מספרים, אידיאלים וחבורת המחלקות](19-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA)
 
 
 ---

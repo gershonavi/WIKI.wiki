@@ -136,7 +136,7 @@ Cas9 עלול לחתוך גם באתרים שדומים למטרה אבל אינ
 
 **השיעור הקודם:** [qPCR ושבבי DNA](B11-11-qPCR-%D7%95%D7%A9%D7%91%D7%91%D7%99-DNA) · **השיעור הבא:** [מעבדה 7: טרנספורמציה של pGLO](B11-13-%D7%9E%D7%A2%D7%91%D7%93%D7%94-pGLO)
 
-**להעמקה:** [קריספר](https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%99%D7%A1%D7%A4%D7%A8) · [Cas9](W01-Cas9) · [עריכה גנטית](https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%99%D7%9B%D7%AA_%D7%92%D7%A0%D7%95%D7%9D)
+**להעמקה:** [קריספר](https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%99%D7%A1%D7%A4%D7%A8) · [Cas9](Cas9) · [עריכה גנטית](https://he.wikipedia.org/wiki/%D7%A2%D7%A8%D7%99%D7%9B%D7%AA_%D7%92%D7%A0%D7%95%D7%9D)
 
 ---
 <sub>חלק מהקורס [ביוטכנולוגיה לכיתה יא](../BIOTECH11.md). התוכן מופץ ברישיון [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).</sub>

@@ -152,7 +152,7 @@ $`\gamma(z)=\frac1\pi\,\frac{z^q-z}{(z^q-z)^2-1}`$
 <a id="fn-4"></a>4. <span dir="ltr">S. Kochen, Integer valued rational functions over the p-adic numbers: A p-adic analogue of the theory of real fields, in: Number Theory, Proc. Sympos. Pure Math. 12, AMS (1969), 57–73; F.-V. Kuhlmann, p-adically closed field, Encyclopedia of Mathematics.</span>  
 
 ---
-**בקורס:** [שיעור 19: תורת המספרים האלגברית: שדות מספרים, אידיאלים וחבורת המחלקות](19-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA)
+**בקורס:** [שיעור 19: תורת המספרים האלגברית – שדות מספרים, אידיאלים וחבורת המחלקות](19-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA) · [שיעור 19: תורת המספרים האלגברית: שדות מספרים, אידיאלים וחבורת המחלקות](19-%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%9E%D7%A1%D7%A4%D7%A8%D7%99%D7%9D-%D7%94%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA)
 
 
 ---
