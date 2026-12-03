@@ -30,6 +30,10 @@ ClustalW מדויק פחות מ-MAFFT, MUSCLE ו-T-Coffee במדדי השווא�
 <a id="fn-1"></a>1. Thompson, J. D.; Higgins, D. G.; Gibson, T. J., CLUSTAL W: improving the sensitivity of progressive multiple sequence alignment, *Nucleic Acids Research*, 22, 4673–4680, 1994, [<doi:10.1093/nar/22.22.4673>](https://doi.org/10.1093/nar/22.22.4673).  
 
 ---
+**בקורס:** [ביואינפורמטיקה, יחידה 10: יישור רצפים מרובה](I10-%D7%99%D7%99%D7%A9%D7%95%D7%A8-%D7%9E%D7%A8%D7%95%D7%91%D7%94)
+
+
+---
 קטגוריות: [ביואינפורמטיקה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%91%D7%99%D7%95%D7%90%D7%99%D7%A0%D7%A4%D7%95%D7%A8%D7%9E%D7%98%D7%99%D7%A7%D7%94) · [כלי תוכנה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%9B%D7%9C%D7%99-%D7%AA%D7%95%D7%9B%D7%A0%D7%94)
 
 
