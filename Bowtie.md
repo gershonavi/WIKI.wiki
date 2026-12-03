@@ -38,6 +38,10 @@
 <a id="fn-1"></a>1. Langmead, B. et al., Ultrafast and memory-efficient alignment of short DNA sequences to the human genome, *Genome Biology*, 10, R25, 2009, [<doi:10.1186/gb-2009-10-3-r25>](https://doi.org/10.1186/gb-2009-10-3-r25).  
 
 ---
+**בקורס:** [ביואינפורמטיקה, יחידה 6: אלגוריתמים ומבני נתונים ברצפים](I06-%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9E%D7%99%D7%9D)
+
+
+---
 קטגוריות: [ביואינפורמטיקה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%91%D7%99%D7%95%D7%90%D7%99%D7%A0%D7%A4%D7%95%D7%A8%D7%9E%D7%98%D7%99%D7%A7%D7%94) · [כלי תוכנה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%9B%D7%9C%D7%99-%D7%AA%D7%95%D7%9B%D7%A0%D7%94)
 
 

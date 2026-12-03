@@ -38,6 +38,10 @@ Nextflow בנויה על **זרימת נתונים** (dataflow): הצינור מ
 <a id="fn-1"></a>1. Di Tommaso, P. et al., Nextflow enables reproducible computational workflows, *Nature Biotechnology*, 35, 316–319, 2017, [<doi:10.1038/nbt.3820>](https://doi.org/10.1038/nbt.3820).  
 
 ---
+**בקורס:** [ביואינפורמטיקה, יחידה 4: תכנות מדעי וכלי עבודה](I04-%D7%9B%D7%9C%D7%99%D7%9D)
+
+
+---
 קטגוריות: [ביואינפורמטיקה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%91%D7%99%D7%95%D7%90%D7%99%D7%A0%D7%A4%D7%95%D7%A8%D7%9E%D7%98%D7%99%D7%A7%D7%94) · [כלי תוכנה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%9B%D7%9C%D7%99-%D7%AA%D7%95%D7%9B%D7%A0%D7%94)
 
 
