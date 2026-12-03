@@ -43,6 +43,10 @@
 <a id="fn-1"></a>1. Krogh, A. et al., Hidden Markov models in computational biology: applications to protein modeling, *Journal of Molecular Biology*, 235, 1501–1531, 1994, [<doi:10.1006/jmbi.1994.1104>](https://doi.org/10.1006/jmbi.1994.1104).  
 
 ---
+**בקורס:** [ביואינפורמטיקה, יחידה 8: מטריצות ניקוד ומודלים אבולוציוניים](I08-%D7%9E%D7%98%D7%A8%D7%99%D7%A6%D7%95%D7%AA-%D7%A0%D7%99%D7%A7%D7%95%D7%93)
+
+
+---
 קטגוריות: [ביואינפורמטיקה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%91%D7%99%D7%95%D7%90%D7%99%D7%A0%D7%A4%D7%95%D7%A8%D7%9E%D7%98%D7%99%D7%A7%D7%94)
 
 
