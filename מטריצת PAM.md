@@ -36,6 +36,10 @@
 <a id="fn-1"></a>1. Dayhoff, M. O.; Schwartz, R. M.; Orcutt, B. C., A model of evolutionary change in proteins, *Atlas of Protein Sequence and Structure*, 5, 345–352, 1978.  
 
 ---
+**בקורס:** [ביואינפורמטיקה, יחידה 1: מהי ביואינפורמטיקה](I01-%D7%9E%D7%91%D7%95%D7%90)
+
+
+---
 קטגוריות: [ביואינפורמטיקה](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94-%D7%91%D7%99%D7%95%D7%90%D7%99%D7%A0%D7%A4%D7%95%D7%A8%D7%9E%D7%98%D7%99%D7%A7%D7%94)
 
 
