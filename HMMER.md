@@ -46,4 +46,4 @@ HMMER מדווח ציון ביטים ו[ערך E](%D7%A2%D7%A8%D7%9A-E), ובנ�
 
 
 ---
-<sub>התוכן מופץ ברישיון [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), ואפשר להעתיק אותו בחזרה לוויקיפדיה. [קוד הוויקי של הדף](https://github.com/gershonavi/WIKI/blob/main/wiki/HMMER.wiki)</sub>
+<sub>התוכן מופץ ברישיון [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): מותר להעתיק ולשנות, גם בחזרה לוויקיפדיה, בתנאי שמציינים את המקורות — הערך האנגלי ו-WIKI — gershonavi ([פרטים](../LICENSE-CONTENT.md)). [קוד הוויקי של הדף](https://github.com/gershonavi/WIKI/blob/main/wiki/HMMER.wiki)</sub>

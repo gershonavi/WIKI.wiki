@@ -2298,7 +2298,7 @@ DNA, ביטוי גנים, אנזימי הגבלה, שיבוט, PCR ו-qPCR, West
 
 ## רישיון ובנייה
 
-התוכן ברישיון [CC BY-SA 4.0](https://github.com/gershonavi/WIKI/blob/main/LICENSE-CONTENT.md), כמו ויקיפדיה, כך שכל אחד רשאי להעתיק אותו בחזרה לוויקיפדיה עם ציון המקור. הקוד (סקריפט ההמרה) ברישיון [MIT](https://github.com/gershonavi/WIKI/blob/main/LICENSE).
+מותר להעתיק ולשנות כל דבר באתר, בתנאי שמציינים את המקור (WIKI — gershonavi). הערכים המתורגמים ברישיון [CC BY-SA 4.0](https://github.com/gershonavi/WIKI/blob/main/LICENSE-CONTENT.md), כמו ויקיפדיה, כך שכל אחד רשאי להעתיק אותו בחזרה לוויקיפדיה עם ציון המקור. הקוד (סקריפט ההמרה) ברישיון [MIT](https://github.com/gershonavi/WIKI/blob/main/LICENSE).
 
 בנייה מחדש:
 
