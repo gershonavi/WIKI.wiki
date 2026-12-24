@@ -355,7 +355,7 @@ DNA, ביטוי גנים, אנזימי הגבלה, שיבוט, PCR ו-qPCR, West
 
 ## ערכי ויקיפדיה בעברית
 
-**2258 ערכים**, מסודרים לפי נושא. כל ערך מופיע כאן פעם אחת, תחת הקטגוריה הראשית שלו; בדף הקטגוריות הוא יכול להופיע בכמה קטגוריות. כל ערך קיים פעמיים בקוד המקור: כדף לקריאה בתיקייה [`pages/`](https://github.com/gershonavi/WIKI/tree/main/pages), וכקוד ויקי בתיקייה [`wiki/`](https://github.com/gershonavi/WIKI/tree/main/wiki).
+**2259 ערכים**, מסודרים לפי נושא. כל ערך מופיע כאן פעם אחת, תחת הקטגוריה הראשית שלו; בדף הקטגוריות הוא יכול להופיע בכמה קטגוריות. כל ערך קיים פעמיים בקוד המקור: כדף לקריאה בתיקייה [`pages/`](https://github.com/gershonavi/WIKI/tree/main/pages), וכקוד ויקי בתיקייה [`wiki/`](https://github.com/gershonavi/WIKI/tree/main/wiki).
 
 אינדקסים נוספים: [קטגוריות וערכים לפי האלף-בית](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%95%D7%AA) · [ערכי המדעים](TERMS)
 
@@ -599,6 +599,7 @@ DNA, ביטוי גנים, אנזימי הגבלה, שיבוט, PCR ו-qPCR, West
 * [סקירת האקוסטיקה](%D7%A1%D7%A7%D7%99%D7%A8%D7%AA-%D7%94%D7%90%D7%A7%D7%95%D7%A1%D7%98%D7%99%D7%A7%D7%94) – Outline of acoustics
 * [רמת רעש הרקע](%D7%A8%D7%9E%D7%AA-%D7%A8%D7%A2%D7%A9-%D7%94%D7%A8%D7%A7%D7%A2) – Ambient noise level
 * [תאוריה אקוסטית](%D7%AA%D7%90%D7%95%D7%A8%D7%99%D7%94-%D7%90%D7%A7%D7%95%D7%A1%D7%98%D7%99%D7%AA) – Acoustic theory
+* [תדר שמע](%D7%AA%D7%93%D7%A8-%D7%A9%D7%9E%D7%A2) – Audio frequency
 * [תהודה אקוסטית](%D7%AA%D7%94%D7%95%D7%93%D7%94-%D7%90%D7%A7%D7%95%D7%A1%D7%98%D7%99%D7%AA) – Acoustic resonance
 * [תהודה פאראמגנטית אקוסטית](%D7%AA%D7%94%D7%95%D7%93%D7%94-%D7%A4%D7%90%D7%A8%D7%90%D7%9E%D7%92%D7%A0%D7%98%D7%99%D7%AA-%D7%90%D7%A7%D7%95%D7%A1%D7%98%D7%99%D7%AA) – Acoustic paramagnetic resonance
 
