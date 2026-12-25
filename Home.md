@@ -355,7 +355,7 @@ DNA, ביטוי גנים, אנזימי הגבלה, שיבוט, PCR ו-qPCR, West
 
 ## ערכי ויקיפדיה בעברית
 
-**2380 ערכים**, מסודרים לפי נושא. כל ערך מופיע כאן פעם אחת, תחת הקטגוריה הראשית שלו; בדף הקטגוריות הוא יכול להופיע בכמה קטגוריות. כל ערך קיים פעמיים בקוד המקור: כדף לקריאה בתיקייה [`pages/`](https://github.com/gershonavi/WIKI/tree/main/pages), וכקוד ויקי בתיקייה [`wiki/`](https://github.com/gershonavi/WIKI/tree/main/wiki).
+**2381 ערכים**, מסודרים לפי נושא. כל ערך מופיע כאן פעם אחת, תחת הקטגוריה הראשית שלו; בדף הקטגוריות הוא יכול להופיע בכמה קטגוריות. כל ערך קיים פעמיים בקוד המקור: כדף לקריאה בתיקייה [`pages/`](https://github.com/gershonavi/WIKI/tree/main/pages), וכקוד ויקי בתיקייה [`wiki/`](https://github.com/gershonavi/WIKI/tree/main/wiki).
 
 אינדקסים נוספים: [קטגוריות וערכים לפי האלף-בית](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%95%D7%AA) · [ערכי המדעים](TERMS)
 
@@ -3867,6 +3867,7 @@ DNA, ביטוי גנים, אנזימי הגבלה, שיבוט, PCR ו-qPCR, West
 * [משפט בוגוליובוב–פרסיוק](%D7%9E%D7%A9%D7%A4%D7%98-%D7%91%D7%95%D7%92%D7%95%D7%9C%D7%99%D7%95%D7%91%D7%95%D7%91%E2%80%93%D7%A4%D7%A8%D7%A1%D7%99%D7%95%D7%A7) – Bogoliubov–Parasyuk theorem
 * [פיתוח 1 חלקי N](%D7%A4%D7%99%D7%AA%D7%95%D7%97-1-%D7%97%D7%9C%D7%A7%D7%99-N) – 1/N expansion
 * [שדה בוזוני](%D7%A9%D7%93%D7%94-%D7%91%D7%95%D7%96%D7%95%D7%A0%D7%99) – Bosonic field
+* [תורת הפרעות סיבתית](%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%A4%D7%A8%D7%A2%D7%95%D7%AA-%D7%A1%D7%99%D7%91%D7%AA%D7%99%D7%AA) – Causal perturbation theory
 * [תורת שדות סקלרית](%D7%AA%D7%95%D7%A8%D7%AA-%D7%A9%D7%93%D7%95%D7%AA-%D7%A1%D7%A7%D7%9C%D7%A8%D7%99%D7%AA) – Scalar field theory
 * [תורת שדות קוונטית אלגברית](%D7%AA%D7%95%D7%A8%D7%AA-%D7%A9%D7%93%D7%95%D7%AA-%D7%A7%D7%95%D7%95%D7%A0%D7%98%D7%99%D7%AA-%D7%90%D7%9C%D7%92%D7%91%D7%A8%D7%99%D7%AA) – Algebraic quantum field theory
 * [תורת שדות קונפורמית](%D7%AA%D7%95%D7%A8%D7%AA-%D7%A9%D7%93%D7%95%D7%AA-%D7%A7%D7%95%D7%A0%D7%A4%D7%95%D7%A8%D7%9E%D7%99%D7%AA) – Conformal field theory
