@@ -355,7 +355,7 @@ DNA, ביטוי גנים, אנזימי הגבלה, שיבוט, PCR ו-qPCR, West
 
 ## ערכי ויקיפדיה בעברית
 
-**2386 ערכים**, מסודרים לפי נושא. כל ערך מופיע כאן פעם אחת, תחת הקטגוריה הראשית שלו; בדף הקטגוריות הוא יכול להופיע בכמה קטגוריות. כל ערך קיים פעמיים בקוד המקור: כדף לקריאה בתיקייה [`pages/`](https://github.com/gershonavi/WIKI/tree/main/pages), וכקוד ויקי בתיקייה [`wiki/`](https://github.com/gershonavi/WIKI/tree/main/wiki).
+**2387 ערכים**, מסודרים לפי נושא. כל ערך מופיע כאן פעם אחת, תחת הקטגוריה הראשית שלו; בדף הקטגוריות הוא יכול להופיע בכמה קטגוריות. כל ערך קיים פעמיים בקוד המקור: כדף לקריאה בתיקייה [`pages/`](https://github.com/gershonavi/WIKI/tree/main/pages), וכקוד ויקי בתיקייה [`wiki/`](https://github.com/gershonavi/WIKI/tree/main/wiki).
 
 אינדקסים נוספים: [קטגוריות וערכים לפי האלף-בית](%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%95%D7%AA) · [ערכי המדעים](TERMS)
 
@@ -3045,6 +3045,7 @@ DNA, ביטוי גנים, אנזימי הגבלה, שיבוט, PCR ו-qPCR, West
 * [פיזור לא אלסטי](%D7%A4%D7%99%D7%96%D7%95%D7%A8-%D7%9C%D7%90-%D7%90%D7%9C%D7%A1%D7%98%D7%99) – Inelastic scattering
 * [רשימת בריונים](%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%91%D7%A8%D7%99%D7%95%D7%A0%D7%99%D7%9D) – List of baryons
 * [רשימת מזונים](%D7%A8%D7%A9%D7%99%D7%9E%D7%AA-%D7%9E%D7%96%D7%95%D7%A0%D7%99%D7%9D) – List of mesons
+* [שבירת סימטריה כירלית](%D7%A9%D7%91%D7%99%D7%A8%D7%AA-%D7%A1%D7%99%D7%9E%D7%98%D7%A8%D7%99%D7%94-%D7%9B%D7%99%D7%A8%D7%9C%D7%99%D7%AA) – Chiral symmetry breaking
 * [תורת הפרעות כירלית](%D7%AA%D7%95%D7%A8%D7%AA-%D7%94%D7%A4%D7%A8%D7%A2%D7%95%D7%AA-%D7%9B%D7%99%D7%A8%D7%9C%D7%99%D7%AA) – Chiral perturbation theory
 * [תחתיות](%D7%AA%D7%97%D7%AA%D7%99%D7%95%D7%AA) – Bottomness
 * [תנודת חלקיקים נייטרליים](%D7%AA%D7%A0%D7%95%D7%93%D7%AA-%D7%97%D7%9C%D7%A7%D7%99%D7%A7%D7%99%D7%9D-%D7%A0%D7%99%D7%99%D7%98%D7%A8%D7%9C%D7%99%D7%99%D7%9D) – Neutral particle oscillation
